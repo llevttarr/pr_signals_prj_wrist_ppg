@@ -4,3 +4,4 @@ __pycache__/
 runs/
 data/
 catboost_info/
+.pytest_cache/
