@@ -70,8 +70,15 @@ def cached(sid):
     if not path.exists():
         m = sio.loadmat(song_file(sid), variable_names=[f"data{sid}", "fs"])
         assert m["fs"][0, 0] == FS, "unexpected sampling rate"
+        x = m[f"data{sid}"]
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        np.save(path, m[f"data{sid}"].astype(np.float32))
+        part = path.with_name(f"song{sid}.part.npy")
+        out = np.lib.format.open_memmap(part, mode="w+", dtype=np.float32, shape=x.shape)
+        for c in range(x.shape[0]):
+            out[c] = x[c]
+        out.flush()
+        del out
+        part.rename(path)
     return path
 
 
@@ -88,3 +95,6 @@ class Song:
     @property
     def segment(self):
         return np.array(self.eeg[:, START * FS:(START + LENGTH) * FS, :])
+
+    def channel(self, ch):
+        return np.array(self.eeg[ch, START * FS:(START + LENGTH) * FS, :]).T

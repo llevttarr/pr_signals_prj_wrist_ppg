@@ -25,8 +25,22 @@ def top_peaks(f, s, lo, hi, n):
     return picked
 
 
-def spectral_peak(x, fs):
-    raise NotImplementedError("step 3")
+def harmonic_snr(f, s, f0, hs=(1, 2, 3, 4)):
+    out = []
+    for h in hs:
+        near = np.abs(f - h * f0) <= 0.002 * h * f0 + f[1] - f[0]
+        out.append(s[..., near].max(axis=-1))
+    return np.mean(out, axis=0)
+
+
+def spectral_peak(x, fs, whiten=True, lo=0.5, hi=5):
+    f, p = spectrum(x, fs)
+    keep = f <= hi + 1
+    f, p = f[keep], p[..., keep]
+    if whiten:
+        p = local_snr(p)
+    band = (f >= lo) & (f <= hi)
+    return f[band][np.argmax(p[..., band], axis=-1)]
 
 
 def harmonic_sum(x, fs):
