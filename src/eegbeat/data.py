@@ -1,12 +1,21 @@
+import io
+import shutil
 import urllib.request
+import zipfile
 from pathlib import Path
 
+import numpy as np
 import scipy.io as sio
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "nmedt"
+CACHE_DIR = ROOT / "data" / "cache"
 RESULTS_DIR = ROOT / "results"
 URL = "https://stacks.stanford.edu/file/druid:jn859kj8079/"
+FS = 125
+START = 15
+LENGTH = 240
+FCZ = 5
 SONGS = {
     21: ("Bonobo", "First Fires", 55.97),
     22: ("LA Priest", "Oino", 69.44),
@@ -33,19 +42,49 @@ def download(names):
         if path.exists():
             continue
         part = path.with_name(name + ".part")
-        urllib.request.urlretrieve(URL + name, part)
+        req = urllib.request.Request(URL + name, headers={"User-Agent": "eegbeat/0.1"})
+        with urllib.request.urlopen(req, timeout=60) as r, open(part, "wb") as fh:
+            shutil.copyfileobj(r, fh)
         part.rename(path)
+
+
+def eeg_subjects():
+    info = sio.loadmat(DATA_DIR / "participantInfo.mat", squeeze_me=True)["participantInfo"]
+    return [str(r["id"]) for r in info]
+
+
+def taps():
+    rows = []
+    with zipfile.ZipFile(DATA_DIR / "TapIt.zip") as z:
+        for name in sorted(z.namelist()):
+            stem = name.split("/")[-1].removesuffix(".txt")
+            if not name.endswith(".txt") or "order" in stem:
+                continue
+            person, song = stem.split("_")
+            rows.append((f"S{person[1:]}", 20 + int(song), np.loadtxt(io.BytesIO(z.read(name)), ndmin=1)))
+    return rows
+
+
+def cached(sid):
+    path = CACHE_DIR / f"song{sid}.npy"
+    if not path.exists():
+        m = sio.loadmat(song_file(sid), variable_names=[f"data{sid}", "fs"])
+        assert m["fs"][0, 0] == FS, "unexpected sampling rate"
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        np.save(path, m[f"data{sid}"].astype(np.float32))
+    return path
 
 
 class Song:
     def __init__(self, sid):
         self.id = sid
         self.artist, self.title, self.bpm = SONGS[sid]
-        m = sio.loadmat(song_file(sid))
-        self.eeg = m[f"data{sid}"]
-        self.fs = float(m["fs"][0, 0])
-        self.subjects = [s[0] for s in m[f"subs{sid}"][0]]
+        self.eeg = np.load(cached(sid), mmap_mode="r")
 
     @property
     def f0(self):
         return self.bpm / 60
+
+    @property
+    def segment(self):
+        return np.array(self.eeg[:, START * FS:(START + LENGTH) * FS, :])
