@@ -28,10 +28,11 @@ PYTHONPATH=src .venv/bin/python -m eegbeat evaluate   # step 7
 .venv/bin/python -m pytest
 ```
 
-Every command takes optional song ids (21-30). Figures and tables go to `results/`. Steps 1-4
-work so far, see `PLAN.md`. Run `truth` before `baseline`, it reads the tapped tempos. A song
-file holds about 0.7 GB of doubles; the first use of a song writes a float32 copy to
-`data/cache/` (0.35 GB each) that later steps read without loading it all.
+Every command takes optional song ids (21-30). Figures and tables go to `results/`. Run them in
+order: `truth` makes the tapped tempos every later step scores against, and `evaluate` reads
+the tables of `baseline` and `tempo`. A song file holds about 0.7 GB of doubles; the first use
+of a song writes a float32 copy to `data/cache/` (0.35 GB each) that later steps read without
+loading it all.
 
 ## Code layout
 
@@ -39,8 +40,8 @@ file holds about 0.7 GB of doubles; the first use of a song writes a float32 cop
 |---|---|
 | `data.py` | song table, download, `Song` (eeg as channels x time x people, 125 Hz) |
 | `enhance.py` | beat and band covariances, PCA and GED spatial filters, comb filter |
-| `tempo.py` | spectrum, local SNR, beat SNR, spectral peak, harmonic sum, autocorrelation, comb filter bank |
-| `evaluate.py` | tempo from taps, tempo accuracy |
+| `tempo.py` | spectrum, local SNR, beat SNR, tempo scores over 50-200 BPM: peak, harmonic sum, autocorrelation, comb bank; tempo refinement |
+| `evaluate.py` | tempo from taps, tempo accuracy (4 %, with octaves) |
 | `cli.py` | one command per step |
 
 ## Data notes

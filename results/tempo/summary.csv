@@ -1,0 +1,17 @@
+estimator,signal,% ok,% ok up to octave
+peak,fcz 1 person,16,28
+peak,fcz average,60,90
+harmonic sum,fcz 1 person,20,38
+harmonic sum,fcz average,70,100
+autocorrelation,fcz 1 person,10,20
+autocorrelation,fcz average,40,70
+comb bank,fcz 1 person,26,42
+comb bank,fcz average,70,100
+peak,ged 1 person,16,34
+peak,ged average,40,60
+harmonic sum,ged 1 person,36,66
+harmonic sum,ged average,80,100
+autocorrelation,ged 1 person,15,30
+autocorrelation,ged average,50,90
+comb bank,ged 1 person,44,67
+comb bank,ged average,70,100

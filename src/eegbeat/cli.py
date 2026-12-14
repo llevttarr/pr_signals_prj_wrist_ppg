@@ -5,11 +5,12 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import scipy.signal as ss
+import scipy.stats as st
 
-from eegbeat.data import EXTRA, FCZ, FS, RESULTS_DIR, SONGS, Song, download, eeg_subjects, song_file, taps
+from eegbeat.data import EXTRA, FCZ, FS, LENGTH, RESULTS_DIR, SONGS, START, Song, download, eeg_subjects, song_file, taps
 from eegbeat.enhance import HARMONICS, comb_filter, comb_response, covs, ged_filter, pca_filter
 from eegbeat.evaluate import accuracy, tapped_tempo
-from eegbeat.tempo import harmonic_snr, local_snr, spectral_peak, spectrum, top_peaks
+from eegbeat.tempo import BPM, ESTIMATORS, estimate, harmonic_score, harmonic_snr, local_snr, refine, spectral_peak, spectrum, top_peaks
 
 matplotlib.use("Agg")
 plt.rcParams["axes.grid"] = True
@@ -202,7 +203,7 @@ def baseline(songs):
 
 def snr_spectrum(x):
     f, p = spectrum(x, FS)
-    keep = f <= 11
+    keep = f <= 14
     return f[keep], local_snr(p[..., keep])
 
 
@@ -250,7 +251,7 @@ def averaging(songs, ref, out):
     print(table.to_string(index=False))
 
 
-def spatial(songs, ref, out):
+def covariances(songs, ref):
     assert len(songs) > 1, "spatial filters are fit on the other songs, need at least 2"
     S, R = {}, {}
     for sid in songs:
@@ -260,19 +261,34 @@ def spatial(songs, ref, out):
             s, r = covs(x[:, :, p], FS, ref[sid] / 60)
             S[sid] = S[sid] + s / np.trace(r)
             R[sid] = R[sid] + r / np.trace(r)
+    return S, R
 
-    names = eeg_subjects() + ["average"]
-    rows, spec, trace = [], {}, {}
+
+def others(d, songs, sid):
+    t = 0
+    for k in songs:
+        if k != sid:
+            t = t + d[k]
+    return t
+
+
+def filtered(songs, S, R):
+    out = {}
     for sid in songs:
-        St, Rt = 0, 0
-        for k in songs:
-            if k != sid:
-                St, Rt = St + S[k], Rt + R[k]
+        St, Rt = others(S, songs, sid), others(R, songs, sid)
         x = Song(sid).segment
         ys = {"fcz": x[FCZ].T, "pca": np.einsum("c,ctp->pt", pca_filter(Rt), x), "ged": np.einsum("c,ctp->pt", ged_filter(St, Rt), x)}
-        trace[sid] = ys["ged"].mean(axis=0)
+        out[sid] = {}
         for method, y in ys.items():
-            y = np.vstack([y, y.mean(axis=0)])
+            out[sid][method] = np.vstack([y, y.mean(axis=0)])
+    return out
+
+
+def spatial(songs, ref, out, ys):
+    names = eeg_subjects() + ["average"]
+    rows, spec = [], {}
+    for sid in songs:
+        for method, y in ys[sid].items():
             f, s = snr_spectrum(y)
             spec[sid, method] = (f, s[-1])
             bpm = 60 * spectral_peak(y, FS)
@@ -320,7 +336,7 @@ def spatial(songs, ref, out):
     for ax, sid in zip(axes.T.ravel(), songs):
         for method in ("ged", "fcz"):
             f, s = spec[sid, method]
-            keep = f >= 0.5
+            keep = (f >= 0.5) & (f <= 11)
             ax.plot(f[keep], s[keep], color=colors[method], linewidth=0.8, label=method)
         for h in HARMONICS:
             ax.axvline(h * ref[sid] / 60, color=BEAT, linestyle="--", linewidth=0.6)
@@ -333,7 +349,6 @@ def spatial(songs, ref, out):
     fig.tight_layout()
     fig.savefig(out / "spectra.png", dpi=110)
     plt.close(fig)
-    return trace
 
 
 def comb_figure(sid, ref, trace, out):
@@ -367,18 +382,354 @@ def enhance(songs):
     ref = reference()
     songs = downloaded(songs)
     averaging(songs, ref, out)
-    trace = spatial(songs, ref, out)
+    ys = filtered(songs, *covariances(songs, ref))
+    spatial(songs, ref, out, ys)
     sid = 29 if 29 in songs else songs[0]
-    comb_figure(sid, ref, trace[sid], out)
+    comb_figure(sid, ref, ys[sid]["ged"][-1], out)
 
 
-def todo(step):
-    def run(songs):
-        raise NotImplementedError(f"step {step}")
-    return run
+def tempo(songs):
+    out = RESULTS_DIR / "tempo"
+    out.mkdir(parents=True, exist_ok=True)
+    ref = reference()
+    songs = downloaded(songs)
+    ys = filtered(songs, *covariances(songs, ref))
+    names = eeg_subjects() + ["average"]
+    rows, curves = [], {}
+    for sid in songs:
+        for method in ("fcz", "ged"):
+            f, s = snr_spectrum(ys[sid][method])
+            for name, fn in ESTIMATORS.items():
+                score = fn(f, s)
+                bpm = estimate(score)
+                ok1, ok2 = accuracy(bpm, ref[sid])
+                if method == "ged":
+                    curves[sid, name] = score[-1]
+                for i, person in enumerate(names):
+                    rows.append((sid, method, name, person, float(bpm[i]), round(float(bpm[i] / ref[sid]), 2), ok1[i], ok2[i]))
+    est = pd.DataFrame(rows, columns=["song", "signal", "estimator", "person", "bpm", "ratio", "ok", "ok up to octave"])
+    est["group"] = np.where(est["person"] == "average", "average", "1 person")
+    est.to_csv(out / "estimates.csv", index=False)
+
+    rows = []
+    for (name, method, group), g in est.groupby(["estimator", "signal", "group"], sort=False):
+        rows.append((name, f"{method} {group}", round(100 * g["ok"].mean()), round(100 * g["ok up to octave"].mean())))
+    summary = pd.DataFrame(rows, columns=["estimator", "signal", "% ok", "% ok up to octave"])
+    summary.to_csv(out / "summary.csv", index=False)
+    print(summary.pivot(index="estimator", columns="signal", values="% ok").loc[list(ESTIMATORS)].to_string())
+    print(summary.pivot(index="estimator", columns="signal", values="% ok up to octave").loc[list(ESTIMATORS)].to_string())
+    ratios = est[(est["signal"] == "ged") & (est["group"] == "average")].pivot(index="song", columns="estimator", values="ratio")[list(ESTIMATORS)]
+    ratios.to_csv(out / "ged_average_ratio.csv")
+    print(ratios.to_string())
+
+    colors = {"fcz 1 person": "#cccccc", "ged 1 person": "#9cc3d1", "fcz average": "#777777", "ged average": COLOR}
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5), sharey=True)
+    for ax, col in zip(axes, ("% ok", "% ok up to octave")):
+        for k, sig in enumerate(colors):
+            g = summary[summary["signal"] == sig].set_index("estimator").loc[list(ESTIMATORS)]
+            ax.bar(np.arange(len(g)) + 0.2 * (k - 1.5), g[col], width=0.2, color=colors[sig], label=sig)
+        ax.set_xticks(range(len(ESTIMATORS)), list(ESTIMATORS))
+        ax.set_xlabel("estimator")
+        ax.set_title("right tempo (within 4 %)" if col == "% ok" else "right up to octave (0.5x, 2x, 3x, 1/3x)", loc="left")
+    axes[0].set_ylabel("songs right, %")
+    axes[0].legend()
+    fig.suptitle("tempo searched in 50-200 BPM, 240 s; GED fit on the other 9 songs")
+    fig.tight_layout()
+    fig.savefig(out / "accuracy.png", dpi=120)
+    plt.close(fig)
+
+    lines = {"peak": "#aaaaaa", "harmonic sum": COLOR, "autocorrelation": BEAT, "comb bank": "#6a4c93"}
+    fig, axes = plt.subplots(5, 2, figsize=(14, 13), sharex=True)
+    for ax, sid in zip(axes.T.ravel(), songs):
+        for name, c in lines.items():
+            y = curves[sid, name]
+            ax.plot(BPM, (y - y.min()) / (y.max() - y.min()), color=c, linewidth=0.9, label=name)
+        for h in (0.5, 1, 2):
+            ax.axvline(h * ref[sid], color="black", linestyle="-" if h == 1 else ":", linewidth=0.8)
+        ax.set_xlim(BPM[0], BPM[-1])
+        ax.set_title(f"{sid} {SONGS[sid][0]}, {ref[sid]:.1f} BPM", loc="left", fontsize=10)
+        ax.set_ylabel("score, 0-1")
+    for ax in axes[-1]:
+        ax.set_xlabel("candidate tempo, BPM")
+    axes[0, 0].legend(fontsize=8)
+    fig.suptitle("GED, 20-person average; black: tapped tempo, dotted: 0.5x and 2x")
+    fig.tight_layout()
+    fig.savefig(out / "scores.png", dpi=110)
+    plt.close(fig)
 
 
-COMMANDS = {"download": get, "info": info, "explore": explore, "truth": truth, "baseline": baseline, "enhance": enhance, "tempo": todo(5), "window": todo(6), "evaluate": todo(7)}
+WINDOWS = (5, 10, 20, 30, 60, 120, 240)
+HOP = 5
+TRACK = 30
+
+
+def window(songs):
+    out = RESULTS_DIR / "window"
+    out.mkdir(parents=True, exist_ok=True)
+    ref = reference()
+    songs = downloaded(songs)
+    ys = filtered(songs, *covariances(songs, ref))
+    rows, track = [], {}
+    for sid in songs:
+        for method in ("fcz", "ged"):
+            for L in WINDOWS:
+                for start in range(0, LENGTH - L + 1, HOP):
+                    f, s = snr_spectrum(ys[sid][method][:, start * FS:(start + L) * FS])
+                    for name, fn in ESTIMATORS.items():
+                        score = fn(f, s)
+                        ok1, ok2 = accuracy(estimate(score), ref[sid])
+                        rows.append((sid, method, L, start, name, ok1[:-1].mean(), ok2[:-1].mean(), ok1[-1], ok2[-1]))
+                        if method == "ged" and L == TRACK and name == "harmonic sum":
+                            track[sid, start] = score[-1]
+    cols = ["song", "signal", "window, s", "start, s", "estimator", "1 person ok", "1 person ok up to octave", "average ok", "average ok up to octave"]
+    win = pd.DataFrame(rows, columns=cols)
+    win.to_csv(out / "windows.csv", index=False)
+    summary = (100 * win.groupby(["signal", "estimator", "window, s"], sort=False)[cols[5:]].mean()).round().astype(int).reset_index()
+    summary.to_csv(out / "summary.csv", index=False)
+    for col in cols[5:]:
+        print(col)
+        print(summary[summary["signal"] == "ged"].pivot(index="estimator", columns="window, s", values=col).loc[list(ESTIMATORS)].to_string())
+
+    lines = {"peak": "#aaaaaa", "harmonic sum": COLOR, "autocorrelation": BEAT, "comb bank": "#6a4c93"}
+    fig, axes = plt.subplots(2, 2, figsize=(13, 8), sharex=True, sharey=True)
+    for ax, col in zip(axes.ravel(), cols[5:]):
+        for name, c in lines.items():
+            g = summary[(summary["signal"] == "ged") & (summary["estimator"] == name)]
+            ax.plot(g["window, s"], g[col], color=c, marker="o", label=f"ged, {name}")
+        g = summary[(summary["signal"] == "fcz") & (summary["estimator"] == "harmonic sum")]
+        ax.plot(g["window, s"], g[col], color="black", linestyle="--", linewidth=1, label="fcz, harmonic sum")
+        ax.set_xscale("log")
+        ax.set_xticks(WINDOWS, [str(L) for L in WINDOWS])
+        ax.minorticks_off()
+        ax.set_title(col, loc="left")
+    for ax in axes[-1]:
+        ax.set_xlabel("window length, s")
+    for ax in axes[:, 0]:
+        ax.set_ylabel("windows right, %")
+    axes[0, 0].legend(fontsize=8)
+    fig.suptitle(f"all windows of each length inside the 240 s, {HOP} s apart; resolution 1/L Hz = 60/L BPM")
+    fig.tight_layout()
+    fig.savefig(out / "accuracy.png", dpi=120)
+    plt.close(fig)
+
+    fig, axes = plt.subplots(5, 2, figsize=(14, 13), sharex=True)
+    for ax, sid in zip(axes.T.ravel(), songs):
+        starts = sorted(start for k, start in track if k == sid)
+        img = []
+        for start in starts:
+            y = track[sid, start]
+            img.append((y - y.min()) / (y.max() - y.min()))
+        t = np.array(starts) + START + TRACK / 2
+        ax.pcolormesh(t, BPM, np.array(img).T, shading="nearest", cmap="viridis")
+        ax.plot(t, BPM[np.argmax(img, axis=1)], color="white", marker="o", markersize=3, linewidth=0)
+        for h in (0.5, 1, 2):
+            if BPM[0] <= h * ref[sid] <= BPM[-1]:
+                ax.axhline(h * ref[sid], color=BEAT, linestyle="-" if h == 1 else ":", linewidth=1)
+        ax.set_title(f"{sid} {SONGS[sid][0]}, {ref[sid]:.1f} BPM", loc="left", fontsize=10)
+        ax.set_ylabel("tempo, BPM")
+        ax.grid(False)
+    for ax in axes[-1]:
+        ax.set_xlabel("window centre, s in song")
+    fig.suptitle(f"tempogram: GED 20-person average, harmonic sum, {TRACK} s windows; dots: estimate, orange: tapped, dotted 0.5x and 2x")
+    fig.tight_layout()
+    fig.savefig(out / "tempogram.png", dpi=110)
+    plt.close(fig)
+
+
+def ladder(out):
+    base = pd.read_csv(RESULTS_DIR / "baseline" / "estimates.csv")
+    est = pd.read_csv(RESULTS_DIR / "tempo" / "estimates.csv")
+    base["group"] = np.where(base["person"] == "average", "average", "1 person")
+    rungs = []
+    for col, name in (("raw peak, bpm", "FCz, highest power\n0.5-5 Hz"), ("snr peak, bpm", "+ whitening\n(local SNR)")):
+        ok1, ok2 = accuracy(base[col], base["tapped bpm"])
+        rungs.append((name, base["group"], ok1, ok2))
+    for signal, name, label in (("fcz", "peak", "+ search\n50-200 BPM"), ("fcz", "harmonic sum", "+ harmonic sum"), ("ged", "harmonic sum", "+ GED spatial\nfilter")):
+        g = est[(est["signal"] == signal) & (est["estimator"] == name)]
+        rungs.append((label, g["group"], g["ok"], g["ok up to octave"]))
+    rows = []
+    for label, group, ok1, ok2 in rungs:
+        for gname in ("1 person", "average"):
+            m = (group == gname).to_numpy()
+            rows.append((label.replace("\n", " "), gname, round(100 * np.mean(np.asarray(ok1)[m])), round(100 * np.mean(np.asarray(ok2)[m]))))
+    table = pd.DataFrame(rows, columns=["step", "group", "% ok", "% ok up to octave"])
+    table.to_csv(out / "ladder.csv", index=False)
+    print(table.to_string(index=False))
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5), sharey=True)
+    for ax, gname in zip(axes, ("1 person", "average")):
+        g = table[table["group"] == gname]
+        x = np.arange(len(g))
+        ax.bar(x - 0.2, g["% ok"], width=0.4, color=COLOR, label="right tempo")
+        ax.bar(x + 0.2, g["% ok up to octave"], width=0.4, color="#9cc3d1", label="right up to octave")
+        ax.set_xticks(x, [r[0] for r in rungs], fontsize=8)
+        ax.set_title("1 person (200 recordings)" if gname == "1 person" else "20-person average (10 songs)", loc="left")
+    axes[0].set_ylabel("right, %")
+    axes[0].legend()
+    fig.suptitle("each processing step added in turn, 240 s, right = within 4 % of the tapped tempo")
+    fig.tight_layout()
+    fig.savefig(out / "ladder.png", dpi=120)
+    plt.close(fig)
+
+
+def people_seconds(songs, ref, ys, out):
+    rng = np.random.default_rng(0)
+    sizes = [1, 2, 4, 8, 12, 16, 20]
+    lengths = [10, 20, 30, 60, 120, 240]
+    rows = []
+    for sid in songs:
+        y = ys[sid]["ged"][:-1]
+        for n in sizes:
+            avg = []
+            for _ in range(20 if n < len(y) else 1):
+                avg.append(y[rng.choice(len(y), n, replace=False)].mean(axis=0))
+            avg = np.array(avg)
+            for L in lengths:
+                parts = []
+                for start in range(0, LENGTH - L + 1, HOP):
+                    parts.append(avg[:, start * FS:(start + L) * FS])
+                f, s = snr_spectrum(np.concatenate(parts))
+                ok1, ok2 = accuracy(estimate(harmonic_score(f, s)), ref[sid])
+                rows.append((sid, n, L, ok1.mean(), ok2.mean()))
+    grid = pd.DataFrame(rows, columns=["song", "people", "seconds", "ok", "ok up to octave"])
+    grid = (100 * grid.groupby(["people", "seconds"])[["ok", "ok up to octave"]].mean()).round().astype(int).reset_index()
+    grid.to_csv(out / "people_seconds.csv", index=False)
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5))
+    for ax, col in zip(axes, ("ok", "ok up to octave")):
+        img = grid.pivot(index="people", columns="seconds", values=col)
+        print(col)
+        print(img.to_string())
+        ax.imshow(img.to_numpy(), origin="lower", cmap="viridis", vmin=0, vmax=100, aspect="auto")
+        for i in range(img.shape[0]):
+            for j in range(img.shape[1]):
+                v = img.iloc[i, j]
+                ax.text(j, i, str(v), ha="center", va="center", color="white" if v < 60 else "black", fontsize=9)
+        ax.set_xticks(range(len(lengths)), [str(L) for L in lengths])
+        ax.set_yticks(range(len(sizes)), [str(n) for n in sizes])
+        ax.set_xlabel("seconds of EEG")
+        ax.set_ylabel("people averaged")
+        ax.set_title("right tempo, %" if col == "ok" else "right up to octave, %", loc="left")
+        ax.grid(False)
+    fig.suptitle("GED + harmonic sum; random groups of people, all windows 5 s apart, 10 songs")
+    fig.tight_layout()
+    fig.savefig(out / "people_seconds.png", dpi=120)
+    plt.close(fig)
+
+
+def electrodes(songs, ref, S, R, out):
+    rng = np.random.default_rng(0)
+    sizes = [1, 2, 4, 8, 16, 32, 64, 125]
+    rows, single = [], []
+    for sid in songs:
+        avg = Song(sid).segment.mean(axis=2)
+        f, s = snr_spectrum(avg)
+        single.append(harmonic_snr(f, s, ref[sid] / 60))
+        St, Rt = others(S, songs, sid), others(R, songs, sid)
+        for k in sizes:
+            y = []
+            for _ in range(20 if k < len(avg) else 1):
+                sub = np.sort(rng.choice(len(avg), k, replace=False))
+                y.append(ged_filter(St[np.ix_(sub, sub)], Rt[np.ix_(sub, sub)]) @ avg[sub])
+            f, s = snr_spectrum(np.array(y))
+            ok1, ok2 = accuracy(estimate(harmonic_score(f, s)), ref[sid])
+            rows.append((sid, k, ok1.mean(), ok2.mean()))
+    table = pd.DataFrame(rows, columns=["song", "electrodes", "ok", "ok up to octave"])
+    table = (100 * table.groupby("electrodes")[["ok", "ok up to octave"]].mean()).round().astype(int).reset_index()
+    table.to_csv(out / "electrodes.csv", index=False)
+    print(table.to_string(index=False))
+    single = np.mean(single, axis=0)
+    order = np.argsort(single)[::-1]
+    print("best single electrodes (EGI number, beat snr):", [(f"E{i + 1}", round(float(single[i]), 1)) for i in order[:8]], f"FCz E{FCZ + 1} rank {int(np.flatnonzero(order == FCZ)[0]) + 1}")
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 4.5))
+    axes[0].plot(table["electrodes"], table["ok"], color=COLOR, marker="o", label="right tempo")
+    axes[0].plot(table["electrodes"], table["ok up to octave"], color="#9cc3d1", marker="o", label="right up to octave")
+    axes[0].set_xscale("log")
+    axes[0].set_xticks(sizes, [str(k) for k in sizes])
+    axes[0].minorticks_off()
+    axes[0].set_xlabel("random electrodes given to GED")
+    axes[0].set_ylabel("right, %")
+    axes[0].set_title("GED on k random electrodes, 20-person average, 240 s", loc="left")
+    axes[0].legend()
+    axes[1].bar(np.arange(len(order)), single[order], color=[BEAT if i == FCZ else COLOR for i in order], width=1)
+    axes[1].set_xlabel("electrode, sorted")
+    axes[1].set_ylabel("beat SNR, mean over songs")
+    axes[1].set_title(f"each electrode alone, 20-person average; orange: FCz (E{FCZ + 1})", loc="left")
+    fig.tight_layout()
+    fig.savefig(out / "electrodes.png", dpi=120)
+    plt.close(fig)
+
+
+def precision(songs, ref, ys, out):
+    rows = []
+    for sid in songs:
+        f, s = snr_spectrum(ys[sid]["ged"][-1])
+        bpm = estimate(harmonic_score(f, s))
+        bpm = refine(f, s, bpm * 2.0 ** np.round(np.log2(SONGS[sid][2] / bpm)))
+        rows.append((sid, SONGS[sid][2], ref[sid], round(float(bpm), 2), round(100 * (bpm / SONGS[sid][2] - 1), 2), round(100 * (bpm / ref[sid] - 1), 2)))
+    table = pd.DataFrame(rows, columns=["song", "table bpm", "tapped bpm", "eeg bpm", "eeg vs table, %", "eeg vs tapped, %"])
+    table.to_csv(out / "precision.csv", index=False)
+    print(table.to_string(index=False))
+
+
+def octave(songs, ref, ys, out):
+    tap = pd.read_csv(RESULTS_DIR / "truth" / "taps.csv")
+    tap = tap[tap["in eeg"]].set_index(["song", "person"])
+    names = eeg_subjects()
+    rows = []
+    for sid in songs:
+        f, s = snr_spectrum(ys[sid]["ged"][:-1])
+        one = harmonic_snr(f, s, ref[sid] / 60, (1,))
+        two = harmonic_snr(f, s, 2 * ref[sid] / 60, (1,))
+        for i, person in enumerate(names):
+            if (sid, person) in tap.index:
+                rows.append((sid, person, int(tap.loc[(sid, person), "octave"]), round(float(one[i]), 2), round(float(two[i]), 2)))
+    per = pd.DataFrame(rows, columns=["song", "person", "tapped octave", "snr at 1x", "snr at 2x"])
+    per["log2 2x / 1x"] = np.log2(per["snr at 2x"] / per["snr at 1x"])
+    per["vs song median"] = per["log2 2x / 1x"] - per.groupby("song")["log2 2x / 1x"].transform("median")
+    per.to_csv(out / "octave.csv", index=False)
+    both = []
+    for sid, g in per.groupby("song"):
+        if (g["tapped octave"] == 0).sum() >= 2 and (g["tapped octave"] == 1).sum() >= 2:
+            both.append(sid)
+    g = per[per["song"].isin(both) & per["tapped octave"].isin([0, 1])]
+    a, b = g[g["tapped octave"] == 1]["vs song median"], g[g["tapped octave"] == 0]["vs song median"]
+    test = st.mannwhitneyu(a, b, alternative="greater")
+    print(f"songs with at least 2 people tapping 1x and 2x: {both}; 2x tappers n={len(a)}, 1x tappers n={len(b)}")
+    print(f"median log2(SNR 2x / SNR 1x) vs song median: 2x tappers {a.median():.2f}, 1x tappers {b.median():.2f}, one-sided Mann-Whitney p = {test.pvalue:.3f}")
+
+    fig, ax = plt.subplots(figsize=(10, 4.5))
+    for k, sid in enumerate(both):
+        for o, c in ((0, "#aaaaaa"), (1, BEAT)):
+            v = g[(g["song"] == sid) & (g["tapped octave"] == o)]["log2 2x / 1x"]
+            ax.scatter(np.full(len(v), k + (0.15 if o else -0.15)) + np.linspace(-0.08, 0.08, len(v)), v, s=18, color=c, label=("tapped 2x" if o else "tapped 1x") if k == 0 else None)
+    ax.axhline(0, color="black", linewidth=0.8)
+    ax.set_xticks(range(len(both)), [str(s) for s in both])
+    ax.set_xlabel("song")
+    ax.set_ylabel("log2(SNR at 2x / SNR at 1x)")
+    ax.set_title(f"each dot one person's EEG (GED); one-sided Mann-Whitney within songs p = {test.pvalue:.2f}", loc="left")
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(out / "octave.png", dpi=120)
+    plt.close(fig)
+
+
+def evaluate(songs):
+    out = RESULTS_DIR / "evaluate"
+    out.mkdir(parents=True, exist_ok=True)
+    ref = reference()
+    songs = downloaded(songs)
+    ladder(out)
+    S, R = covariances(songs, ref)
+    ys = filtered(songs, S, R)
+    people_seconds(songs, ref, ys, out)
+    electrodes(songs, ref, S, R, out)
+    precision(songs, ref, ys, out)
+    octave(songs, ref, ys, out)
+
+
+COMMANDS = {"download": get, "info": info, "explore": explore, "truth": truth, "baseline": baseline, "enhance": enhance, "tempo": tempo, "window": window, "evaluate": evaluate}
 
 
 def main():

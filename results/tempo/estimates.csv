@@ -1,0 +1,1681 @@
+song,signal,estimator,person,bpm,ratio,ok,ok up to octave,group
+21,fcz,peak,S02,123.1,2.24,False,False,1 person
+21,fcz,peak,S03,114.8,2.09,False,False,1 person
+21,fcz,peak,S04,109.6,1.99,False,True,1 person
+21,fcz,peak,S05,102.6,1.86,False,False,1 person
+21,fcz,peak,S06,109.1,1.98,False,True,1 person
+21,fcz,peak,S07,109.6,1.99,False,True,1 person
+21,fcz,peak,S08,67.2,1.22,False,False,1 person
+21,fcz,peak,S09,54.7,0.99,True,True,1 person
+21,fcz,peak,S10,131.3,2.39,False,False,1 person
+21,fcz,peak,S11,161.2,2.93,False,True,1 person
+21,fcz,peak,S12,109.6,1.99,False,True,1 person
+21,fcz,peak,S13,161.7,2.94,False,True,1 person
+21,fcz,peak,S14,57.4,1.04,False,False,1 person
+21,fcz,peak,S15,109.6,1.99,False,True,1 person
+21,fcz,peak,S16,125.3,2.28,False,False,1 person
+21,fcz,peak,S17,54.4,0.99,True,True,1 person
+21,fcz,peak,S19,86.6,1.57,False,False,1 person
+21,fcz,peak,S20,123.3,2.24,False,False,1 person
+21,fcz,peak,S21,53.9,0.98,True,True,1 person
+21,fcz,peak,S23,93.9,1.71,False,False,1 person
+21,fcz,peak,average,109.6,1.99,False,True,average
+21,fcz,harmonic sum,S02,93.0,1.69,False,False,1 person
+21,fcz,harmonic sum,S03,199.8,3.63,False,False,1 person
+21,fcz,harmonic sum,S04,195.2,3.55,False,False,1 person
+21,fcz,harmonic sum,S05,110.1,2.0,False,True,1 person
+21,fcz,harmonic sum,S06,109.8,2.0,False,True,1 person
+21,fcz,harmonic sum,S07,109.6,1.99,False,True,1 person
+21,fcz,harmonic sum,S08,151.9,2.76,False,False,1 person
+21,fcz,harmonic sum,S09,54.9,1.0,True,True,1 person
+21,fcz,harmonic sum,S10,132.2,2.4,False,False,1 person
+21,fcz,harmonic sum,S11,170.5,3.1,False,True,1 person
+21,fcz,harmonic sum,S12,117.3,2.13,False,False,1 person
+21,fcz,harmonic sum,S13,161.9,2.94,False,True,1 person
+21,fcz,harmonic sum,S14,128.2,2.33,False,False,1 person
+21,fcz,harmonic sum,S15,54.8,1.0,True,True,1 person
+21,fcz,harmonic sum,S16,126.6,2.3,False,False,1 person
+21,fcz,harmonic sum,S17,131.3,2.39,False,False,1 person
+21,fcz,harmonic sum,S19,87.3,1.59,False,False,1 person
+21,fcz,harmonic sum,S20,195.5,3.55,False,False,1 person
+21,fcz,harmonic sum,S21,115.1,2.09,False,False,1 person
+21,fcz,harmonic sum,S23,157.5,2.86,False,False,1 person
+21,fcz,harmonic sum,average,109.9,2.0,False,True,average
+21,fcz,autocorrelation,S02,130.0,2.36,False,False,1 person
+21,fcz,autocorrelation,S03,114.5,2.08,False,False,1 person
+21,fcz,autocorrelation,S04,53.3,0.97,True,True,1 person
+21,fcz,autocorrelation,S05,100.8,1.83,False,False,1 person
+21,fcz,autocorrelation,S06,90.8,1.65,False,False,1 person
+21,fcz,autocorrelation,S07,164.5,2.99,False,True,1 person
+21,fcz,autocorrelation,S08,77.9,1.42,False,False,1 person
+21,fcz,autocorrelation,S09,53.0,0.96,True,True,1 person
+21,fcz,autocorrelation,S10,59.4,1.08,False,False,1 person
+21,fcz,autocorrelation,S11,77.6,1.41,False,False,1 person
+21,fcz,autocorrelation,S12,60.4,1.1,False,False,1 person
+21,fcz,autocorrelation,S13,97.2,1.77,False,False,1 person
+21,fcz,autocorrelation,S14,124.9,2.27,False,False,1 person
+21,fcz,autocorrelation,S15,60.4,1.1,False,False,1 person
+21,fcz,autocorrelation,S16,184.4,3.35,False,False,1 person
+21,fcz,autocorrelation,S17,64.7,1.18,False,False,1 person
+21,fcz,autocorrelation,S19,89.6,1.63,False,False,1 person
+21,fcz,autocorrelation,S20,121.6,2.21,False,False,1 person
+21,fcz,autocorrelation,S21,62.0,1.13,False,False,1 person
+21,fcz,autocorrelation,S23,155.7,2.83,False,False,1 person
+21,fcz,autocorrelation,average,54.8,1.0,True,True,average
+21,fcz,comb bank,S02,123.9,2.25,False,False,1 person
+21,fcz,comb bank,S03,199.8,3.63,False,False,1 person
+21,fcz,comb bank,S04,110.1,2.0,False,True,1 person
+21,fcz,comb bank,S05,135.1,2.46,False,False,1 person
+21,fcz,comb bank,S06,55.0,1.0,True,True,1 person
+21,fcz,comb bank,S07,71.4,1.3,False,False,1 person
+21,fcz,comb bank,S08,140.6,2.56,False,False,1 person
+21,fcz,comb bank,S09,55.0,1.0,True,True,1 person
+21,fcz,comb bank,S10,140.8,2.56,False,False,1 person
+21,fcz,comb bank,S11,130.7,2.38,False,False,1 person
+21,fcz,comb bank,S12,110.0,2.0,False,True,1 person
+21,fcz,comb bank,S13,55.4,1.01,True,True,1 person
+21,fcz,comb bank,S14,183.2,3.33,False,False,1 person
+21,fcz,comb bank,S15,55.0,1.0,True,True,1 person
+21,fcz,comb bank,S16,125.7,2.28,False,False,1 person
+21,fcz,comb bank,S17,88.4,1.61,False,False,1 person
+21,fcz,comb bank,S19,87.1,1.58,False,False,1 person
+21,fcz,comb bank,S20,55.0,1.0,True,True,1 person
+21,fcz,comb bank,S21,54.6,0.99,True,True,1 person
+21,fcz,comb bank,S23,157.8,2.87,False,False,1 person
+21,fcz,comb bank,average,55.0,1.0,True,True,average
+21,ged,peak,S02,109.6,1.99,False,True,1 person
+21,ged,peak,S03,127.0,2.31,False,False,1 person
+21,ged,peak,S04,112.3,2.04,False,True,1 person
+21,ged,peak,S05,50.4,0.92,False,False,1 person
+21,ged,peak,S06,109.6,1.99,False,True,1 person
+21,ged,peak,S07,119.3,2.17,False,False,1 person
+21,ged,peak,S08,150.2,2.73,False,False,1 person
+21,ged,peak,S09,109.6,1.99,False,True,1 person
+21,ged,peak,S10,109.6,1.99,False,True,1 person
+21,ged,peak,S11,109.6,1.99,False,True,1 person
+21,ged,peak,S12,82.1,1.49,False,False,1 person
+21,ged,peak,S13,109.6,1.99,False,True,1 person
+21,ged,peak,S14,110.6,2.01,False,True,1 person
+21,ged,peak,S15,109.6,1.99,False,True,1 person
+21,ged,peak,S16,109.6,1.99,False,True,1 person
+21,ged,peak,S17,168.0,3.05,False,True,1 person
+21,ged,peak,S19,197.9,3.6,False,False,1 person
+21,ged,peak,S20,66.7,1.21,False,False,1 person
+21,ged,peak,S21,81.1,1.47,False,False,1 person
+21,ged,peak,S23,68.9,1.25,False,False,1 person
+21,ged,peak,average,109.6,1.99,False,True,average
+21,ged,harmonic sum,S02,160.4,2.92,False,True,1 person
+21,ged,harmonic sum,S03,146.6,2.66,False,False,1 person
+21,ged,harmonic sum,S04,159.7,2.9,False,True,1 person
+21,ged,harmonic sum,S05,182.9,3.32,False,False,1 person
+21,ged,harmonic sum,S06,110.2,2.0,False,True,1 person
+21,ged,harmonic sum,S07,58.4,1.06,False,False,1 person
+21,ged,harmonic sum,S08,138.8,2.52,False,False,1 person
+21,ged,harmonic sum,S09,54.9,1.0,True,True,1 person
+21,ged,harmonic sum,S10,78.5,1.43,False,False,1 person
+21,ged,harmonic sum,S11,109.8,2.0,False,True,1 person
+21,ged,harmonic sum,S12,109.8,2.0,False,True,1 person
+21,ged,harmonic sum,S13,55.1,1.0,True,True,1 person
+21,ged,harmonic sum,S14,121.1,2.2,False,False,1 person
+21,ged,harmonic sum,S15,110.1,2.0,False,True,1 person
+21,ged,harmonic sum,S16,109.8,2.0,False,True,1 person
+21,ged,harmonic sum,S17,168.6,3.06,False,True,1 person
+21,ged,harmonic sum,S19,199.0,3.62,False,False,1 person
+21,ged,harmonic sum,S20,110.2,2.0,False,True,1 person
+21,ged,harmonic sum,S21,67.0,1.22,False,False,1 person
+21,ged,harmonic sum,S23,110.2,2.0,False,True,1 person
+21,ged,harmonic sum,average,109.9,2.0,False,True,average
+21,ged,autocorrelation,S02,50.0,0.91,False,False,1 person
+21,ged,autocorrelation,S03,112.4,2.04,False,True,1 person
+21,ged,autocorrelation,S04,53.2,0.97,True,True,1 person
+21,ged,autocorrelation,S05,63.3,1.15,False,False,1 person
+21,ged,autocorrelation,S06,122.9,2.23,False,False,1 person
+21,ged,autocorrelation,S07,83.9,1.52,False,False,1 person
+21,ged,autocorrelation,S08,184.7,3.36,False,False,1 person
+21,ged,autocorrelation,S09,53.6,0.97,True,True,1 person
+21,ged,autocorrelation,S10,195.0,3.54,False,False,1 person
+21,ged,autocorrelation,S11,54.8,1.0,True,True,1 person
+21,ged,autocorrelation,S12,98.9,1.8,False,False,1 person
+21,ged,autocorrelation,S13,77.6,1.41,False,False,1 person
+21,ged,autocorrelation,S14,72.6,1.32,False,False,1 person
+21,ged,autocorrelation,S15,55.5,1.01,True,True,1 person
+21,ged,autocorrelation,S16,102.4,1.86,False,False,1 person
+21,ged,autocorrelation,S17,55.1,1.0,True,True,1 person
+21,ged,autocorrelation,S19,54.7,0.99,True,True,1 person
+21,ged,autocorrelation,S20,120.5,2.19,False,False,1 person
+21,ged,autocorrelation,S21,50.2,0.91,False,False,1 person
+21,ged,autocorrelation,S23,87.9,1.6,False,False,1 person
+21,ged,autocorrelation,average,108.9,1.98,False,True,average
+21,ged,comb bank,S02,55.0,1.0,True,True,1 person
+21,ged,comb bank,S03,55.0,1.0,True,True,1 person
+21,ged,comb bank,S04,191.4,3.48,False,False,1 person
+21,ged,comb bank,S05,183.3,3.33,False,False,1 person
+21,ged,comb bank,S06,55.0,1.0,True,True,1 person
+21,ged,comb bank,S07,169.4,3.08,False,True,1 person
+21,ged,comb bank,S08,69.4,1.26,False,False,1 person
+21,ged,comb bank,S09,55.0,1.0,True,True,1 person
+21,ged,comb bank,S10,101.6,1.85,False,False,1 person
+21,ged,comb bank,S11,54.3,0.99,True,True,1 person
+21,ged,comb bank,S12,55.0,1.0,True,True,1 person
+21,ged,comb bank,S13,153.3,2.79,False,False,1 person
+21,ged,comb bank,S14,51.5,0.94,False,False,1 person
+21,ged,comb bank,S15,55.0,1.0,True,True,1 person
+21,ged,comb bank,S16,55.0,1.0,True,True,1 person
+21,ged,comb bank,S17,54.9,1.0,True,True,1 person
+21,ged,comb bank,S19,55.1,1.0,True,True,1 person
+21,ged,comb bank,S20,110.0,2.0,False,True,1 person
+21,ged,comb bank,S21,156.2,2.84,False,False,1 person
+21,ged,comb bank,S23,110.0,2.0,False,True,1 person
+21,ged,comb bank,average,55.0,1.0,True,True,average
+22,fcz,peak,S02,126.8,1.82,False,False,1 person
+22,fcz,peak,S03,141.3,2.03,False,True,1 person
+22,fcz,peak,S04,138.5,1.99,False,True,1 person
+22,fcz,peak,S05,112.6,1.62,False,False,1 person
+22,fcz,peak,S06,86.1,1.24,False,False,1 person
+22,fcz,peak,S07,154.2,2.22,False,False,1 person
+22,fcz,peak,S08,102.8,1.48,False,False,1 person
+22,fcz,peak,S09,105.1,1.51,False,False,1 person
+22,fcz,peak,S10,87.1,1.25,False,False,1 person
+22,fcz,peak,S11,172.5,2.48,False,False,1 person
+22,fcz,peak,S12,69.2,1.0,True,True,1 person
+22,fcz,peak,S13,69.2,1.0,True,True,1 person
+22,fcz,peak,S14,84.9,1.22,False,False,1 person
+22,fcz,peak,S15,138.5,1.99,False,True,1 person
+22,fcz,peak,S16,193.9,2.79,False,False,1 person
+22,fcz,peak,S17,157.0,2.26,False,False,1 person
+22,fcz,peak,S19,134.5,1.93,False,True,1 person
+22,fcz,peak,S20,58.7,0.84,False,False,1 person
+22,fcz,peak,S21,152.5,2.19,False,False,1 person
+22,fcz,peak,S23,78.9,1.14,False,False,1 person
+22,fcz,peak,average,69.2,1.0,True,True,average
+22,fcz,harmonic sum,S02,176.8,2.54,False,False,1 person
+22,fcz,harmonic sum,S03,178.8,2.57,False,False,1 person
+22,fcz,harmonic sum,S04,138.6,1.99,False,True,1 person
+22,fcz,harmonic sum,S05,139.0,2.0,False,True,1 person
+22,fcz,harmonic sum,S06,138.7,2.0,False,True,1 person
+22,fcz,harmonic sum,S07,139.0,2.0,False,True,1 person
+22,fcz,harmonic sum,S08,178.9,2.57,False,False,1 person
+22,fcz,harmonic sum,S09,92.6,1.33,False,False,1 person
+22,fcz,harmonic sum,S10,187.1,2.69,False,False,1 person
+22,fcz,harmonic sum,S11,138.7,2.0,False,True,1 person
+22,fcz,harmonic sum,S12,138.9,2.0,False,True,1 person
+22,fcz,harmonic sum,S13,170.2,2.45,False,False,1 person
+22,fcz,harmonic sum,S14,57.6,0.83,False,False,1 person
+22,fcz,harmonic sum,S15,138.6,1.99,False,True,1 person
+22,fcz,harmonic sum,S16,69.3,1.0,True,True,1 person
+22,fcz,harmonic sum,S17,138.7,2.0,False,True,1 person
+22,fcz,harmonic sum,S19,134.5,1.93,False,True,1 person
+22,fcz,harmonic sum,S20,145.0,2.09,False,False,1 person
+22,fcz,harmonic sum,S21,123.0,1.77,False,False,1 person
+22,fcz,harmonic sum,S23,174.1,2.5,False,False,1 person
+22,fcz,harmonic sum,average,139.3,2.0,False,True,average
+22,fcz,autocorrelation,S02,57.9,0.83,False,False,1 person
+22,fcz,autocorrelation,S03,67.8,0.98,True,True,1 person
+22,fcz,autocorrelation,S04,147.1,2.12,False,False,1 person
+22,fcz,autocorrelation,S05,116.0,1.67,False,False,1 person
+22,fcz,autocorrelation,S06,66.0,0.95,False,False,1 person
+22,fcz,autocorrelation,S07,70.4,1.01,True,True,1 person
+22,fcz,autocorrelation,S08,170.1,2.45,False,False,1 person
+22,fcz,autocorrelation,S09,95.4,1.37,False,False,1 person
+22,fcz,autocorrelation,S10,75.2,1.08,False,False,1 person
+22,fcz,autocorrelation,S11,140.0,2.01,False,True,1 person
+22,fcz,autocorrelation,S12,71.1,1.02,True,True,1 person
+22,fcz,autocorrelation,S13,128.5,1.85,False,False,1 person
+22,fcz,autocorrelation,S14,53.5,0.77,False,False,1 person
+22,fcz,autocorrelation,S15,71.1,1.02,True,True,1 person
+22,fcz,autocorrelation,S16,55.0,0.79,False,False,1 person
+22,fcz,autocorrelation,S17,142.4,2.05,False,True,1 person
+22,fcz,autocorrelation,S19,94.8,1.36,False,False,1 person
+22,fcz,autocorrelation,S20,141.5,2.04,False,True,1 person
+22,fcz,autocorrelation,S21,141.8,2.04,False,True,1 person
+22,fcz,autocorrelation,S23,92.3,1.33,False,False,1 person
+22,fcz,autocorrelation,average,134.2,1.93,False,True,average
+22,fcz,comb bank,S02,57.0,0.82,False,False,1 person
+22,fcz,comb bank,S03,179.0,2.58,False,False,1 person
+22,fcz,comb bank,S04,69.5,1.0,True,True,1 person
+22,fcz,comb bank,S05,139.0,2.0,False,True,1 person
+22,fcz,comb bank,S06,139.0,2.0,False,True,1 person
+22,fcz,comb bank,S07,141.1,2.03,False,True,1 person
+22,fcz,comb bank,S08,179.1,2.58,False,False,1 person
+22,fcz,comb bank,S09,92.7,1.33,False,False,1 person
+22,fcz,comb bank,S10,77.2,1.11,False,False,1 person
+22,fcz,comb bank,S11,139.0,2.0,False,True,1 person
+22,fcz,comb bank,S12,69.5,1.0,True,True,1 person
+22,fcz,comb bank,S13,170.2,2.45,False,False,1 person
+22,fcz,comb bank,S14,157.1,2.26,False,False,1 person
+22,fcz,comb bank,S15,69.5,1.0,True,True,1 person
+22,fcz,comb bank,S16,69.5,1.0,True,True,1 person
+22,fcz,comb bank,S17,55.6,0.8,False,False,1 person
+22,fcz,comb bank,S19,88.5,1.27,False,False,1 person
+22,fcz,comb bank,S20,69.5,1.0,True,True,1 person
+22,fcz,comb bank,S21,69.4,1.0,True,True,1 person
+22,fcz,comb bank,S23,69.5,1.0,True,True,1 person
+22,fcz,comb bank,average,69.5,1.0,True,True,average
+22,ged,peak,S02,182.9,2.63,False,False,1 person
+22,ged,peak,S03,61.4,0.88,False,False,1 person
+22,ged,peak,S04,138.5,1.99,False,True,1 person
+22,ged,peak,S05,164.0,2.36,False,False,1 person
+22,ged,peak,S06,74.4,1.07,False,False,1 person
+22,ged,peak,S07,138.5,1.99,False,True,1 person
+22,ged,peak,S08,102.8,1.48,False,False,1 person
+22,ged,peak,S09,83.1,1.2,False,False,1 person
+22,ged,peak,S10,193.4,2.78,False,False,1 person
+22,ged,peak,S11,157.2,2.26,False,False,1 person
+22,ged,peak,S12,69.2,1.0,True,True,1 person
+22,ged,peak,S13,150.7,2.17,False,False,1 person
+22,ged,peak,S14,81.6,1.17,False,False,1 person
+22,ged,peak,S15,138.5,1.99,False,True,1 person
+22,ged,peak,S16,199.7,2.87,False,False,1 person
+22,ged,peak,S17,170.7,2.46,False,False,1 person
+22,ged,peak,S19,182.9,2.63,False,False,1 person
+22,ged,peak,S20,138.5,1.99,False,True,1 person
+22,ged,peak,S21,69.2,1.0,True,True,1 person
+22,ged,peak,S23,174.0,2.5,False,False,1 person
+22,ged,peak,average,69.2,1.0,True,True,average
+22,ged,harmonic sum,S02,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S03,138.8,2.0,False,True,1 person
+22,ged,harmonic sum,S04,82.8,1.19,False,False,1 person
+22,ged,harmonic sum,S05,139.1,2.0,False,True,1 person
+22,ged,harmonic sum,S06,139.0,2.0,False,True,1 person
+22,ged,harmonic sum,S07,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S08,69.3,1.0,True,True,1 person
+22,ged,harmonic sum,S09,92.6,1.33,False,False,1 person
+22,ged,harmonic sum,S10,97.0,1.4,False,False,1 person
+22,ged,harmonic sum,S11,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S12,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S13,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S14,69.3,1.0,True,True,1 person
+22,ged,harmonic sum,S15,69.3,1.0,True,True,1 person
+22,ged,harmonic sum,S16,69.7,1.0,True,True,1 person
+22,ged,harmonic sum,S17,139.3,2.0,False,True,1 person
+22,ged,harmonic sum,S19,91.6,1.32,False,False,1 person
+22,ged,harmonic sum,S20,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,S21,139.0,2.0,False,True,1 person
+22,ged,harmonic sum,S23,138.7,2.0,False,True,1 person
+22,ged,harmonic sum,average,69.3,1.0,True,True,average
+22,ged,autocorrelation,S02,70.9,1.02,True,True,1 person
+22,ged,autocorrelation,S03,67.4,0.97,True,True,1 person
+22,ged,autocorrelation,S04,74.1,1.07,False,False,1 person
+22,ged,autocorrelation,S05,91.4,1.31,False,False,1 person
+22,ged,autocorrelation,S06,129.5,1.86,False,False,1 person
+22,ged,autocorrelation,S07,133.6,1.92,False,True,1 person
+22,ged,autocorrelation,S08,91.5,1.32,False,False,1 person
+22,ged,autocorrelation,S09,164.2,2.36,False,False,1 person
+22,ged,autocorrelation,S10,66.8,0.96,True,True,1 person
+22,ged,autocorrelation,S11,69.0,0.99,True,True,1 person
+22,ged,autocorrelation,S12,69.2,1.0,True,True,1 person
+22,ged,autocorrelation,S13,64.9,0.93,False,False,1 person
+22,ged,autocorrelation,S14,66.3,0.95,False,False,1 person
+22,ged,autocorrelation,S15,81.8,1.18,False,False,1 person
+22,ged,autocorrelation,S16,89.1,1.28,False,False,1 person
+22,ged,autocorrelation,S17,57.2,0.82,False,False,1 person
+22,ged,autocorrelation,S19,129.7,1.87,False,False,1 person
+22,ged,autocorrelation,S20,115.5,1.66,False,False,1 person
+22,ged,autocorrelation,S21,69.0,0.99,True,True,1 person
+22,ged,autocorrelation,S23,94.5,1.36,False,False,1 person
+22,ged,autocorrelation,average,69.3,1.0,True,True,average
+22,ged,comb bank,S02,69.5,1.0,True,True,1 person
+22,ged,comb bank,S03,69.5,1.0,True,True,1 person
+22,ged,comb bank,S04,139.0,2.0,False,True,1 person
+22,ged,comb bank,S05,139.0,2.0,False,True,1 person
+22,ged,comb bank,S06,69.5,1.0,True,True,1 person
+22,ged,comb bank,S07,69.5,1.0,True,True,1 person
+22,ged,comb bank,S08,69.5,1.0,True,True,1 person
+22,ged,comb bank,S09,69.5,1.0,True,True,1 person
+22,ged,comb bank,S10,194.2,2.79,False,False,1 person
+22,ged,comb bank,S11,69.5,1.0,True,True,1 person
+22,ged,comb bank,S12,69.5,1.0,True,True,1 person
+22,ged,comb bank,S13,69.5,1.0,True,True,1 person
+22,ged,comb bank,S14,69.5,1.0,True,True,1 person
+22,ged,comb bank,S15,69.5,1.0,True,True,1 person
+22,ged,comb bank,S16,69.5,1.0,True,True,1 person
+22,ged,comb bank,S17,69.5,1.0,True,True,1 person
+22,ged,comb bank,S19,92.7,1.33,False,False,1 person
+22,ged,comb bank,S20,69.5,1.0,True,True,1 person
+22,ged,comb bank,S21,69.5,1.0,True,True,1 person
+22,ged,comb bank,S23,69.5,1.0,True,True,1 person
+22,ged,comb bank,average,69.5,1.0,True,True,average
+23,fcz,peak,S02,168.7,2.28,False,False,1 person
+23,fcz,peak,S03,147.5,1.99,False,True,1 person
+23,fcz,peak,S04,182.2,2.46,False,False,1 person
+23,fcz,peak,S05,108.6,1.47,False,False,1 person
+23,fcz,peak,S06,156.0,2.11,False,False,1 person
+23,fcz,peak,S07,174.0,2.35,False,False,1 person
+23,fcz,peak,S08,191.9,2.59,False,False,1 person
+23,fcz,peak,S09,147.5,1.99,False,True,1 person
+23,fcz,peak,S10,85.9,1.16,False,False,1 person
+23,fcz,peak,S11,188.9,2.55,False,False,1 person
+23,fcz,peak,S12,61.4,0.83,False,False,1 person
+23,fcz,peak,S13,73.7,1.0,True,True,1 person
+23,fcz,peak,S14,198.9,2.69,False,False,1 person
+23,fcz,peak,S15,98.1,1.32,False,False,1 person
+23,fcz,peak,S16,147.8,2.0,False,True,1 person
+23,fcz,peak,S17,170.0,2.3,False,False,1 person
+23,fcz,peak,S19,105.3,1.42,False,False,1 person
+23,fcz,peak,S20,147.5,1.99,False,True,1 person
+23,fcz,peak,S21,99.4,1.34,False,False,1 person
+23,fcz,peak,S23,52.4,0.71,False,False,1 person
+23,fcz,peak,average,147.5,1.99,False,True,average
+23,fcz,harmonic sum,S02,168.7,2.28,False,False,1 person
+23,fcz,harmonic sum,S03,73.8,1.0,True,True,1 person
+23,fcz,harmonic sum,S04,184.3,2.49,False,False,1 person
+23,fcz,harmonic sum,S05,109.2,1.47,False,False,1 person
+23,fcz,harmonic sum,S06,159.1,2.15,False,False,1 person
+23,fcz,harmonic sum,S07,166.5,2.25,False,False,1 person
+23,fcz,harmonic sum,S08,192.5,2.6,False,False,1 person
+23,fcz,harmonic sum,S09,73.9,1.0,True,True,1 person
+23,fcz,harmonic sum,S10,195.7,2.64,False,False,1 person
+23,fcz,harmonic sum,S11,128.5,1.74,False,False,1 person
+23,fcz,harmonic sum,S12,154.0,2.08,False,True,1 person
+23,fcz,harmonic sum,S13,177.7,2.4,False,False,1 person
+23,fcz,harmonic sum,S14,116.3,1.57,False,False,1 person
+23,fcz,harmonic sum,S15,98.7,1.33,False,False,1 person
+23,fcz,harmonic sum,S16,168.7,2.28,False,False,1 person
+23,fcz,harmonic sum,S17,179.2,2.42,False,False,1 person
+23,fcz,harmonic sum,S19,189.4,2.56,False,False,1 person
+23,fcz,harmonic sum,S20,54.9,0.74,False,False,1 person
+23,fcz,harmonic sum,S21,164.2,2.22,False,False,1 person
+23,fcz,harmonic sum,S23,136.6,1.84,False,False,1 person
+23,fcz,harmonic sum,average,74.2,1.0,True,True,average
+23,fcz,autocorrelation,S02,165.0,2.23,False,False,1 person
+23,fcz,autocorrelation,S03,168.0,2.27,False,False,1 person
+23,fcz,autocorrelation,S04,128.3,1.73,False,False,1 person
+23,fcz,autocorrelation,S05,103.3,1.39,False,False,1 person
+23,fcz,autocorrelation,S06,93.3,1.26,False,False,1 person
+23,fcz,autocorrelation,S07,192.1,2.59,False,False,1 person
+23,fcz,autocorrelation,S08,64.2,0.87,False,False,1 person
+23,fcz,autocorrelation,S09,162.5,2.19,False,False,1 person
+23,fcz,autocorrelation,S10,76.4,1.03,True,True,1 person
+23,fcz,autocorrelation,S11,66.1,0.89,False,False,1 person
+23,fcz,autocorrelation,S12,64.5,0.87,False,False,1 person
+23,fcz,autocorrelation,S13,89.6,1.21,False,False,1 person
+23,fcz,autocorrelation,S14,144.4,1.95,False,True,1 person
+23,fcz,autocorrelation,S15,86.9,1.17,False,False,1 person
+23,fcz,autocorrelation,S16,171.5,2.32,False,False,1 person
+23,fcz,autocorrelation,S17,57.6,0.78,False,False,1 person
+23,fcz,autocorrelation,S19,105.7,1.43,False,False,1 person
+23,fcz,autocorrelation,S20,55.9,0.75,False,False,1 person
+23,fcz,autocorrelation,S21,54.6,0.74,False,False,1 person
+23,fcz,autocorrelation,S23,131.8,1.78,False,False,1 person
+23,fcz,autocorrelation,average,78.5,1.06,False,False,average
+23,fcz,comb bank,S02,169.0,2.28,False,False,1 person
+23,fcz,comb bank,S03,74.0,1.0,True,True,1 person
+23,fcz,comb bank,S04,74.0,1.0,True,True,1 person
+23,fcz,comb bank,S05,104.2,1.41,False,False,1 person
+23,fcz,comb bank,S06,159.4,2.15,False,False,1 person
+23,fcz,comb bank,S07,166.4,2.25,False,False,1 person
+23,fcz,comb bank,S08,72.3,0.98,True,True,1 person
+23,fcz,comb bank,S09,122.0,1.65,False,False,1 person
+23,fcz,comb bank,S10,81.2,1.1,False,False,1 person
+23,fcz,comb bank,S11,128.8,1.74,False,False,1 person
+23,fcz,comb bank,S12,188.7,2.55,False,False,1 person
+23,fcz,comb bank,S13,108.9,1.47,False,False,1 person
+23,fcz,comb bank,S14,77.5,1.05,False,False,1 person
+23,fcz,comb bank,S15,74.3,1.0,True,True,1 person
+23,fcz,comb bank,S16,168.6,2.28,False,False,1 person
+23,fcz,comb bank,S17,157.4,2.13,False,False,1 person
+23,fcz,comb bank,S19,106.6,1.44,False,False,1 person
+23,fcz,comb bank,S20,186.4,2.52,False,False,1 person
+23,fcz,comb bank,S21,164.1,2.22,False,False,1 person
+23,fcz,comb bank,S23,127.9,1.73,False,False,1 person
+23,fcz,comb bank,average,74.0,1.0,True,True,average
+23,ged,peak,S02,149.8,2.02,False,True,1 person
+23,ged,peak,S03,147.5,1.99,False,True,1 person
+23,ged,peak,S04,147.5,1.99,False,True,1 person
+23,ged,peak,S05,111.8,1.51,False,False,1 person
+23,ged,peak,S06,147.5,1.99,False,True,1 person
+23,ged,peak,S07,119.6,1.61,False,False,1 person
+23,ged,peak,S08,50.4,0.68,False,False,1 person
+23,ged,peak,S09,147.5,1.99,False,True,1 person
+23,ged,peak,S10,147.5,1.99,False,True,1 person
+23,ged,peak,S11,188.9,2.55,False,False,1 person
+23,ged,peak,S12,147.5,1.99,False,True,1 person
+23,ged,peak,S13,73.7,1.0,True,True,1 person
+23,ged,peak,S14,147.5,1.99,False,True,1 person
+23,ged,peak,S15,107.1,1.45,False,False,1 person
+23,ged,peak,S16,168.0,2.27,False,False,1 person
+23,ged,peak,S17,117.3,1.58,False,False,1 person
+23,ged,peak,S19,73.7,1.0,True,True,1 person
+23,ged,peak,S20,168.5,2.28,False,False,1 person
+23,ged,peak,S21,147.5,1.99,False,True,1 person
+23,ged,peak,S23,52.4,0.71,False,False,1 person
+23,ged,peak,average,147.5,1.99,False,True,average
+23,ged,harmonic sum,S02,75.3,1.02,True,True,1 person
+23,ged,harmonic sum,S03,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S04,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S05,173.6,2.34,False,False,1 person
+23,ged,harmonic sum,S06,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S07,76.6,1.03,True,True,1 person
+23,ged,harmonic sum,S08,51.1,0.69,False,False,1 person
+23,ged,harmonic sum,S09,74.1,1.0,True,True,1 person
+23,ged,harmonic sum,S10,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S11,188.9,2.55,False,False,1 person
+23,ged,harmonic sum,S12,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S13,187.5,2.53,False,False,1 person
+23,ged,harmonic sum,S14,179.2,2.42,False,False,1 person
+23,ged,harmonic sum,S15,189.5,2.56,False,False,1 person
+23,ged,harmonic sum,S16,153.7,2.08,False,True,1 person
+23,ged,harmonic sum,S17,196.5,2.65,False,False,1 person
+23,ged,harmonic sum,S19,189.4,2.56,False,False,1 person
+23,ged,harmonic sum,S20,147.6,1.99,False,True,1 person
+23,ged,harmonic sum,S21,73.8,1.0,True,True,1 person
+23,ged,harmonic sum,S23,52.7,0.71,False,False,1 person
+23,ged,harmonic sum,average,74.2,1.0,True,True,average
+23,ged,autocorrelation,S02,160.5,2.17,False,False,1 person
+23,ged,autocorrelation,S03,167.0,2.25,False,False,1 person
+23,ged,autocorrelation,S04,68.9,0.93,False,False,1 person
+23,ged,autocorrelation,S05,58.5,0.79,False,False,1 person
+23,ged,autocorrelation,S06,68.5,0.92,False,False,1 person
+23,ged,autocorrelation,S07,54.7,0.74,False,False,1 person
+23,ged,autocorrelation,S08,107.5,1.45,False,False,1 person
+23,ged,autocorrelation,S09,61.3,0.83,False,False,1 person
+23,ged,autocorrelation,S10,155.8,2.1,False,False,1 person
+23,ged,autocorrelation,S11,122.2,1.65,False,False,1 person
+23,ged,autocorrelation,S12,71.9,0.97,True,True,1 person
+23,ged,autocorrelation,S13,187.4,2.53,False,False,1 person
+23,ged,autocorrelation,S14,170.5,2.3,False,False,1 person
+23,ged,autocorrelation,S15,91.2,1.23,False,False,1 person
+23,ged,autocorrelation,S16,144.1,1.95,False,True,1 person
+23,ged,autocorrelation,S17,65.6,0.89,False,False,1 person
+23,ged,autocorrelation,S19,109.2,1.47,False,False,1 person
+23,ged,autocorrelation,S20,149.9,2.02,False,True,1 person
+23,ged,autocorrelation,S21,156.9,2.12,False,False,1 person
+23,ged,autocorrelation,S23,65.9,0.89,False,False,1 person
+23,ged,autocorrelation,average,75.4,1.02,True,True,average
+23,ged,comb bank,S02,57.6,0.78,False,False,1 person
+23,ged,comb bank,S03,74.0,1.0,True,True,1 person
+23,ged,comb bank,S04,74.0,1.0,True,True,1 person
+23,ged,comb bank,S05,104.2,1.41,False,False,1 person
+23,ged,comb bank,S06,74.0,1.0,True,True,1 person
+23,ged,comb bank,S07,55.5,0.75,False,False,1 person
+23,ged,comb bank,S08,137.3,1.85,False,False,1 person
+23,ged,comb bank,S09,74.0,1.0,True,True,1 person
+23,ged,comb bank,S10,60.7,0.82,False,False,1 person
+23,ged,comb bank,S11,71.6,0.97,True,True,1 person
+23,ged,comb bank,S12,74.0,1.0,True,True,1 person
+23,ged,comb bank,S13,74.0,1.0,True,True,1 person
+23,ged,comb bank,S14,74.0,1.0,True,True,1 person
+23,ged,comb bank,S15,74.3,1.0,True,True,1 person
+23,ged,comb bank,S16,168.8,2.28,False,False,1 person
+23,ged,comb bank,S17,73.6,0.99,True,True,1 person
+23,ged,comb bank,S19,160.3,2.16,False,False,1 person
+23,ged,comb bank,S20,147.3,1.99,False,True,1 person
+23,ged,comb bank,S21,59.2,0.8,False,False,1 person
+23,ged,comb bank,S23,165.3,2.23,False,False,1 person
+23,ged,comb bank,average,74.0,1.0,True,True,average
+24,fcz,peak,S02,82.1,0.99,True,True,1 person
+24,fcz,peak,S03,193.4,2.34,False,False,1 person
+24,fcz,peak,S04,82.1,0.99,True,True,1 person
+24,fcz,peak,S05,112.3,1.36,False,False,1 person
+24,fcz,peak,S06,82.1,0.99,True,True,1 person
+24,fcz,peak,S07,184.7,2.24,False,False,1 person
+24,fcz,peak,S08,65.9,0.8,False,False,1 person
+24,fcz,peak,S09,82.1,0.99,True,True,1 person
+24,fcz,peak,S10,164.5,1.99,False,True,1 person
+24,fcz,peak,S11,82.1,0.99,True,True,1 person
+24,fcz,peak,S12,82.1,0.99,True,True,1 person
+24,fcz,peak,S13,82.1,0.99,True,True,1 person
+24,fcz,peak,S14,149.0,1.8,False,False,1 person
+24,fcz,peak,S15,82.1,0.99,True,True,1 person
+24,fcz,peak,S16,94.4,1.14,False,False,1 person
+24,fcz,peak,S17,82.1,0.99,True,True,1 person
+24,fcz,peak,S19,164.5,1.99,False,True,1 person
+24,fcz,peak,S20,76.9,0.93,False,False,1 person
+24,fcz,peak,S21,82.1,0.99,True,True,1 person
+24,fcz,peak,S23,66.9,0.81,False,False,1 person
+24,fcz,peak,average,82.1,0.99,True,True,average
+24,fcz,harmonic sum,S02,82.6,1.0,True,True,1 person
+24,fcz,harmonic sum,S03,155.5,1.88,False,False,1 person
+24,fcz,harmonic sum,S04,82.4,1.0,True,True,1 person
+24,fcz,harmonic sum,S05,123.9,1.5,False,False,1 person
+24,fcz,harmonic sum,S06,82.4,1.0,True,True,1 person
+24,fcz,harmonic sum,S07,184.9,2.24,False,False,1 person
+24,fcz,harmonic sum,S08,164.7,1.99,False,True,1 person
+24,fcz,harmonic sum,S09,82.3,1.0,True,True,1 person
+24,fcz,harmonic sum,S10,187.1,2.27,False,False,1 person
+24,fcz,harmonic sum,S11,82.4,1.0,True,True,1 person
+24,fcz,harmonic sum,S12,82.5,1.0,True,True,1 person
+24,fcz,harmonic sum,S13,82.7,1.0,True,True,1 person
+24,fcz,harmonic sum,S14,134.1,1.62,False,False,1 person
+24,fcz,harmonic sum,S15,82.6,1.0,True,True,1 person
+24,fcz,harmonic sum,S16,135.4,1.64,False,False,1 person
+24,fcz,harmonic sum,S17,165.3,2.0,False,True,1 person
+24,fcz,harmonic sum,S19,165.5,2.0,False,True,1 person
+24,fcz,harmonic sum,S20,123.9,1.5,False,False,1 person
+24,fcz,harmonic sum,S21,82.5,1.0,True,True,1 person
+24,fcz,harmonic sum,S23,164.6,1.99,False,True,1 person
+24,fcz,harmonic sum,average,82.3,1.0,True,True,average
+24,fcz,autocorrelation,S02,82.2,1.0,True,True,1 person
+24,fcz,autocorrelation,S03,69.6,0.84,False,False,1 person
+24,fcz,autocorrelation,S04,81.3,0.98,True,True,1 person
+24,fcz,autocorrelation,S05,54.0,0.65,False,False,1 person
+24,fcz,autocorrelation,S06,89.6,1.08,False,False,1 person
+24,fcz,autocorrelation,S07,91.8,1.11,False,False,1 person
+24,fcz,autocorrelation,S08,68.2,0.83,False,False,1 person
+24,fcz,autocorrelation,S09,77.9,0.94,False,False,1 person
+24,fcz,autocorrelation,S10,80.4,0.97,True,True,1 person
+24,fcz,autocorrelation,S11,99.5,1.2,False,False,1 person
+24,fcz,autocorrelation,S12,69.1,0.84,False,False,1 person
+24,fcz,autocorrelation,S13,67.3,0.81,False,False,1 person
+24,fcz,autocorrelation,S14,101.9,1.23,False,False,1 person
+24,fcz,autocorrelation,S15,200.0,2.42,False,False,1 person
+24,fcz,autocorrelation,S16,59.7,0.72,False,False,1 person
+24,fcz,autocorrelation,S17,71.4,0.86,False,False,1 person
+24,fcz,autocorrelation,S19,72.7,0.88,False,False,1 person
+24,fcz,autocorrelation,S20,119.7,1.45,False,False,1 person
+24,fcz,autocorrelation,S21,140.6,1.7,False,False,1 person
+24,fcz,autocorrelation,S23,54.6,0.66,False,False,1 person
+24,fcz,autocorrelation,average,82.6,1.0,True,True,average
+24,fcz,comb bank,S02,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S03,161.4,1.95,False,True,1 person
+24,fcz,comb bank,S04,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S05,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S06,165.0,2.0,False,True,1 person
+24,fcz,comb bank,S07,185.3,2.24,False,False,1 person
+24,fcz,comb bank,S08,165.0,2.0,False,True,1 person
+24,fcz,comb bank,S09,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S10,120.8,1.46,False,False,1 person
+24,fcz,comb bank,S11,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S12,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S13,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S14,104.5,1.27,False,False,1 person
+24,fcz,comb bank,S15,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S16,176.9,2.14,False,False,1 person
+24,fcz,comb bank,S17,82.5,1.0,True,True,1 person
+24,fcz,comb bank,S19,165.2,2.0,False,True,1 person
+24,fcz,comb bank,S20,77.3,0.94,False,False,1 person
+24,fcz,comb bank,S21,82.6,1.0,True,True,1 person
+24,fcz,comb bank,S23,165.0,2.0,False,True,1 person
+24,fcz,comb bank,average,82.5,1.0,True,True,average
+24,ged,peak,S02,82.1,0.99,True,True,1 person
+24,ged,peak,S03,71.2,0.86,False,False,1 person
+24,ged,peak,S04,82.1,0.99,True,True,1 person
+24,ged,peak,S05,164.5,1.99,False,True,1 person
+24,ged,peak,S06,164.5,1.99,False,True,1 person
+24,ged,peak,S07,184.7,2.24,False,False,1 person
+24,ged,peak,S08,59.4,0.72,False,False,1 person
+24,ged,peak,S09,82.1,0.99,True,True,1 person
+24,ged,peak,S10,164.5,1.99,False,True,1 person
+24,ged,peak,S11,82.1,0.99,True,True,1 person
+24,ged,peak,S12,82.1,0.99,True,True,1 person
+24,ged,peak,S13,82.1,0.99,True,True,1 person
+24,ged,peak,S14,90.9,1.1,False,False,1 person
+24,ged,peak,S15,82.1,0.99,True,True,1 person
+24,ged,peak,S16,82.1,0.99,True,True,1 person
+24,ged,peak,S17,82.1,0.99,True,True,1 person
+24,ged,peak,S19,164.5,1.99,False,True,1 person
+24,ged,peak,S20,177.9,2.15,False,False,1 person
+24,ged,peak,S21,82.1,0.99,True,True,1 person
+24,ged,peak,S23,82.1,0.99,True,True,1 person
+24,ged,peak,average,82.1,0.99,True,True,average
+24,ged,harmonic sum,S02,82.6,1.0,True,True,1 person
+24,ged,harmonic sum,S03,165.1,2.0,False,True,1 person
+24,ged,harmonic sum,S04,82.6,1.0,True,True,1 person
+24,ged,harmonic sum,S05,164.6,1.99,False,True,1 person
+24,ged,harmonic sum,S06,82.3,1.0,True,True,1 person
+24,ged,harmonic sum,S07,92.9,1.12,False,False,1 person
+24,ged,harmonic sum,S08,164.7,1.99,False,True,1 person
+24,ged,harmonic sum,S09,82.3,1.0,True,True,1 person
+24,ged,harmonic sum,S10,133.0,1.61,False,False,1 person
+24,ged,harmonic sum,S11,123.6,1.5,False,False,1 person
+24,ged,harmonic sum,S12,82.4,1.0,True,True,1 person
+24,ged,harmonic sum,S13,82.4,1.0,True,True,1 person
+24,ged,harmonic sum,S14,164.6,1.99,False,True,1 person
+24,ged,harmonic sum,S15,82.6,1.0,True,True,1 person
+24,ged,harmonic sum,S16,82.3,1.0,True,True,1 person
+24,ged,harmonic sum,S17,164.6,1.99,False,True,1 person
+24,ged,harmonic sum,S19,82.3,1.0,True,True,1 person
+24,ged,harmonic sum,S20,123.8,1.5,False,False,1 person
+24,ged,harmonic sum,S21,82.3,1.0,True,True,1 person
+24,ged,harmonic sum,S23,164.6,1.99,False,True,1 person
+24,ged,harmonic sum,average,82.3,1.0,True,True,average
+24,ged,autocorrelation,S02,79.0,0.96,False,False,1 person
+24,ged,autocorrelation,S03,68.0,0.82,False,False,1 person
+24,ged,autocorrelation,S04,75.9,0.92,False,False,1 person
+24,ged,autocorrelation,S05,87.6,1.06,False,False,1 person
+24,ged,autocorrelation,S06,55.2,0.67,False,False,1 person
+24,ged,autocorrelation,S07,170.7,2.07,False,True,1 person
+24,ged,autocorrelation,S08,161.6,1.96,False,True,1 person
+24,ged,autocorrelation,S09,85.2,1.03,True,True,1 person
+24,ged,autocorrelation,S10,62.3,0.75,False,False,1 person
+24,ged,autocorrelation,S11,83.6,1.01,True,True,1 person
+24,ged,autocorrelation,S12,173.7,2.1,False,False,1 person
+24,ged,autocorrelation,S13,94.5,1.14,False,False,1 person
+24,ged,autocorrelation,S14,82.4,1.0,True,True,1 person
+24,ged,autocorrelation,S15,81.9,0.99,True,True,1 person
+24,ged,autocorrelation,S16,80.7,0.98,True,True,1 person
+24,ged,autocorrelation,S17,166.3,2.01,False,True,1 person
+24,ged,autocorrelation,S19,194.1,2.35,False,False,1 person
+24,ged,autocorrelation,S20,167.7,2.03,False,True,1 person
+24,ged,autocorrelation,S21,104.8,1.27,False,False,1 person
+24,ged,autocorrelation,S23,80.8,0.98,True,True,1 person
+24,ged,autocorrelation,average,82.6,1.0,True,True,average
+24,ged,comb bank,S02,82.5,1.0,True,True,1 person
+24,ged,comb bank,S03,165.0,2.0,False,True,1 person
+24,ged,comb bank,S04,82.5,1.0,True,True,1 person
+24,ged,comb bank,S05,82.5,1.0,True,True,1 person
+24,ged,comb bank,S06,82.5,1.0,True,True,1 person
+24,ged,comb bank,S07,185.4,2.24,False,False,1 person
+24,ged,comb bank,S08,165.0,2.0,False,True,1 person
+24,ged,comb bank,S09,82.5,1.0,True,True,1 person
+24,ged,comb bank,S10,133.0,1.61,False,False,1 person
+24,ged,comb bank,S11,82.5,1.0,True,True,1 person
+24,ged,comb bank,S12,82.5,1.0,True,True,1 person
+24,ged,comb bank,S13,82.5,1.0,True,True,1 person
+24,ged,comb bank,S14,165.0,2.0,False,True,1 person
+24,ged,comb bank,S15,82.5,1.0,True,True,1 person
+24,ged,comb bank,S16,82.5,1.0,True,True,1 person
+24,ged,comb bank,S17,82.5,1.0,True,True,1 person
+24,ged,comb bank,S19,82.5,1.0,True,True,1 person
+24,ged,comb bank,S20,82.5,1.0,True,True,1 person
+24,ged,comb bank,S21,82.5,1.0,True,True,1 person
+24,ged,comb bank,S23,82.5,1.0,True,True,1 person
+24,ged,comb bank,average,82.5,1.0,True,True,average
+25,fcz,peak,S02,117.8,1.28,False,False,1 person
+25,fcz,peak,S03,147.5,1.6,False,False,1 person
+25,fcz,peak,S04,75.9,0.82,False,False,1 person
+25,fcz,peak,S05,101.6,1.1,False,False,1 person
+25,fcz,peak,S06,183.4,1.99,False,True,1 person
+25,fcz,peak,S07,150.5,1.63,False,False,1 person
+25,fcz,peak,S08,81.1,0.88,False,False,1 person
+25,fcz,peak,S09,183.4,1.99,False,True,1 person
+25,fcz,peak,S10,86.9,0.94,False,False,1 person
+25,fcz,peak,S11,183.2,1.99,False,True,1 person
+25,fcz,peak,S12,128.5,1.4,False,False,1 person
+25,fcz,peak,S13,135.5,1.47,False,False,1 person
+25,fcz,peak,S14,110.1,1.2,False,False,1 person
+25,fcz,peak,S15,106.1,1.15,False,False,1 person
+25,fcz,peak,S16,153.2,1.66,False,False,1 person
+25,fcz,peak,S17,113.8,1.24,False,False,1 person
+25,fcz,peak,S19,123.8,1.34,False,False,1 person
+25,fcz,peak,S20,145.5,1.58,False,False,1 person
+25,fcz,peak,S21,62.9,0.68,False,False,1 person
+25,fcz,peak,S23,173.2,1.88,False,False,1 person
+25,fcz,peak,average,182.9,1.99,False,True,average
+25,fcz,harmonic sum,S02,110.9,1.2,False,False,1 person
+25,fcz,harmonic sum,S03,183.6,1.99,False,True,1 person
+25,fcz,harmonic sum,S04,91.8,1.0,True,True,1 person
+25,fcz,harmonic sum,S05,139.6,1.52,False,False,1 person
+25,fcz,harmonic sum,S06,183.7,2.0,False,True,1 person
+25,fcz,harmonic sum,S07,184.3,2.0,False,True,1 person
+25,fcz,harmonic sum,S08,123.6,1.34,False,False,1 person
+25,fcz,harmonic sum,S09,91.8,1.0,True,True,1 person
+25,fcz,harmonic sum,S10,87.4,0.95,False,False,1 person
+25,fcz,harmonic sum,S11,183.9,2.0,False,True,1 person
+25,fcz,harmonic sum,S12,122.7,1.33,False,False,1 person
+25,fcz,harmonic sum,S13,172.2,1.87,False,False,1 person
+25,fcz,harmonic sum,S14,178.9,1.94,False,True,1 person
+25,fcz,harmonic sum,S15,183.6,1.99,False,True,1 person
+25,fcz,harmonic sum,S16,149.6,1.63,False,False,1 person
+25,fcz,harmonic sum,S17,184.3,2.0,False,True,1 person
+25,fcz,harmonic sum,S19,195.5,2.12,False,False,1 person
+25,fcz,harmonic sum,S20,183.7,2.0,False,True,1 person
+25,fcz,harmonic sum,S21,184.4,2.0,False,True,1 person
+25,fcz,harmonic sum,S23,91.8,1.0,True,True,1 person
+25,fcz,harmonic sum,average,91.8,1.0,True,True,average
+25,fcz,autocorrelation,S02,118.3,1.29,False,False,1 person
+25,fcz,autocorrelation,S03,60.7,0.66,False,False,1 person
+25,fcz,autocorrelation,S04,76.1,0.83,False,False,1 person
+25,fcz,autocorrelation,S05,125.0,1.36,False,False,1 person
+25,fcz,autocorrelation,S06,79.6,0.86,False,False,1 person
+25,fcz,autocorrelation,S07,76.3,0.83,False,False,1 person
+25,fcz,autocorrelation,S08,125.5,1.36,False,False,1 person
+25,fcz,autocorrelation,S09,69.4,0.75,False,False,1 person
+25,fcz,autocorrelation,S10,149.7,1.63,False,False,1 person
+25,fcz,autocorrelation,S11,90.8,0.99,True,True,1 person
+25,fcz,autocorrelation,S12,77.3,0.84,False,False,1 person
+25,fcz,autocorrelation,S13,65.3,0.71,False,False,1 person
+25,fcz,autocorrelation,S14,113.1,1.23,False,False,1 person
+25,fcz,autocorrelation,S15,68.3,0.74,False,False,1 person
+25,fcz,autocorrelation,S16,171.7,1.87,False,False,1 person
+25,fcz,autocorrelation,S17,59.7,0.65,False,False,1 person
+25,fcz,autocorrelation,S19,109.0,1.18,False,False,1 person
+25,fcz,autocorrelation,S20,53.0,0.58,False,False,1 person
+25,fcz,autocorrelation,S21,191.8,2.08,False,False,1 person
+25,fcz,autocorrelation,S23,54.5,0.59,False,False,1 person
+25,fcz,autocorrelation,average,52.7,0.57,False,False,average
+25,fcz,comb bank,S02,92.0,1.0,True,True,1 person
+25,fcz,comb bank,S03,184.0,2.0,False,True,1 person
+25,fcz,comb bank,S04,122.7,1.33,False,False,1 person
+25,fcz,comb bank,S05,139.9,1.52,False,False,1 person
+25,fcz,comb bank,S06,92.0,1.0,True,True,1 person
+25,fcz,comb bank,S07,122.7,1.33,False,False,1 person
+25,fcz,comb bank,S08,123.8,1.34,False,False,1 person
+25,fcz,comb bank,S09,92.0,1.0,True,True,1 person
+25,fcz,comb bank,S10,154.6,1.68,False,False,1 person
+25,fcz,comb bank,S11,184.0,2.0,False,True,1 person
+25,fcz,comb bank,S12,122.7,1.33,False,False,1 person
+25,fcz,comb bank,S13,52.0,0.56,False,False,1 person
+25,fcz,comb bank,S14,66.3,0.72,False,False,1 person
+25,fcz,comb bank,S15,73.6,0.8,False,False,1 person
+25,fcz,comb bank,S16,131.6,1.43,False,False,1 person
+25,fcz,comb bank,S17,122.7,1.33,False,False,1 person
+25,fcz,comb bank,S19,83.7,0.91,False,False,1 person
+25,fcz,comb bank,S20,92.0,1.0,True,True,1 person
+25,fcz,comb bank,S21,122.6,1.33,False,False,1 person
+25,fcz,comb bank,S23,92.0,1.0,True,True,1 person
+25,fcz,comb bank,average,92.0,1.0,True,True,average
+25,ged,peak,S02,118.3,1.29,False,False,1 person
+25,ged,peak,S03,71.9,0.78,False,False,1 person
+25,ged,peak,S04,149.0,1.62,False,False,1 person
+25,ged,peak,S05,87.4,0.95,False,False,1 person
+25,ged,peak,S06,183.4,1.99,False,True,1 person
+25,ged,peak,S07,56.2,0.61,False,False,1 person
+25,ged,peak,S08,183.4,1.99,False,True,1 person
+25,ged,peak,S09,183.4,1.99,False,True,1 person
+25,ged,peak,S10,153.2,1.66,False,False,1 person
+25,ged,peak,S11,51.7,0.56,False,False,1 person
+25,ged,peak,S12,161.5,1.75,False,False,1 person
+25,ged,peak,S13,123.3,1.34,False,False,1 person
+25,ged,peak,S14,118.1,1.28,False,False,1 person
+25,ged,peak,S15,176.2,1.91,False,False,1 person
+25,ged,peak,S16,141.0,1.53,False,False,1 person
+25,ged,peak,S17,153.2,1.66,False,False,1 person
+25,ged,peak,S19,194.7,2.12,False,False,1 person
+25,ged,peak,S20,172.2,1.87,False,False,1 person
+25,ged,peak,S21,135.3,1.47,False,False,1 person
+25,ged,peak,S23,99.4,1.08,False,False,1 person
+25,ged,peak,average,149.0,1.62,False,False,average
+25,ged,harmonic sum,S02,183.6,1.99,False,True,1 person
+25,ged,harmonic sum,S03,184.4,2.0,False,True,1 person
+25,ged,harmonic sum,S04,91.8,1.0,True,True,1 person
+25,ged,harmonic sum,S05,183.9,2.0,False,True,1 person
+25,ged,harmonic sum,S06,183.7,2.0,False,True,1 person
+25,ged,harmonic sum,S07,91.8,1.0,True,True,1 person
+25,ged,harmonic sum,S08,91.8,1.0,True,True,1 person
+25,ged,harmonic sum,S09,91.8,1.0,True,True,1 person
+25,ged,harmonic sum,S10,184.4,2.0,False,True,1 person
+25,ged,harmonic sum,S11,183.9,2.0,False,True,1 person
+25,ged,harmonic sum,S12,183.6,1.99,False,True,1 person
+25,ged,harmonic sum,S13,184.4,2.0,False,True,1 person
+25,ged,harmonic sum,S14,92.1,1.0,True,True,1 person
+25,ged,harmonic sum,S15,184.0,2.0,False,True,1 person
+25,ged,harmonic sum,S16,184.1,2.0,False,True,1 person
+25,ged,harmonic sum,S17,122.4,1.33,False,False,1 person
+25,ged,harmonic sum,S19,184.1,2.0,False,True,1 person
+25,ged,harmonic sum,S20,183.6,1.99,False,True,1 person
+25,ged,harmonic sum,S21,183.6,1.99,False,True,1 person
+25,ged,harmonic sum,S23,183.7,2.0,False,True,1 person
+25,ged,harmonic sum,average,91.9,1.0,True,True,average
+25,ged,autocorrelation,S02,59.9,0.65,False,False,1 person
+25,ged,autocorrelation,S03,52.4,0.57,False,False,1 person
+25,ged,autocorrelation,S04,54.1,0.59,False,False,1 person
+25,ged,autocorrelation,S05,68.8,0.75,False,False,1 person
+25,ged,autocorrelation,S06,178.7,1.94,False,True,1 person
+25,ged,autocorrelation,S07,51.6,0.56,False,False,1 person
+25,ged,autocorrelation,S08,98.3,1.07,False,False,1 person
+25,ged,autocorrelation,S09,176.8,1.92,False,True,1 person
+25,ged,autocorrelation,S10,179.6,1.95,False,True,1 person
+25,ged,autocorrelation,S11,52.7,0.57,False,False,1 person
+25,ged,autocorrelation,S12,52.9,0.57,False,False,1 person
+25,ged,autocorrelation,S13,178.8,1.94,False,True,1 person
+25,ged,autocorrelation,S14,51.7,0.56,False,False,1 person
+25,ged,autocorrelation,S15,195.5,2.12,False,False,1 person
+25,ged,autocorrelation,S16,172.6,1.88,False,False,1 person
+25,ged,autocorrelation,S17,192.0,2.09,False,False,1 person
+25,ged,autocorrelation,S19,77.3,0.84,False,False,1 person
+25,ged,autocorrelation,S20,52.8,0.57,False,False,1 person
+25,ged,autocorrelation,S21,51.8,0.56,False,False,1 person
+25,ged,autocorrelation,S23,61.5,0.67,False,False,1 person
+25,ged,autocorrelation,average,92.1,1.0,True,True,average
+25,ged,comb bank,S02,184.0,2.0,False,True,1 person
+25,ged,comb bank,S03,92.0,1.0,True,True,1 person
+25,ged,comb bank,S04,92.0,1.0,True,True,1 person
+25,ged,comb bank,S05,66.5,0.72,False,False,1 person
+25,ged,comb bank,S06,92.0,1.0,True,True,1 person
+25,ged,comb bank,S07,73.6,0.8,False,False,1 person
+25,ged,comb bank,S08,92.0,1.0,True,True,1 person
+25,ged,comb bank,S09,92.0,1.0,True,True,1 person
+25,ged,comb bank,S10,184.0,2.0,False,True,1 person
+25,ged,comb bank,S11,184.0,2.0,False,True,1 person
+25,ged,comb bank,S12,92.0,1.0,True,True,1 person
+25,ged,comb bank,S13,184.0,2.0,False,True,1 person
+25,ged,comb bank,S14,122.7,1.33,False,False,1 person
+25,ged,comb bank,S15,92.0,1.0,True,True,1 person
+25,ged,comb bank,S16,122.7,1.33,False,False,1 person
+25,ged,comb bank,S17,122.7,1.33,False,False,1 person
+25,ged,comb bank,S19,73.6,0.8,False,False,1 person
+25,ged,comb bank,S20,92.0,1.0,True,True,1 person
+25,ged,comb bank,S21,92.0,1.0,True,True,1 person
+25,ged,comb bank,S23,184.0,2.0,False,True,1 person
+25,ged,comb bank,average,92.0,1.0,True,True,average
+26,fcz,peak,S02,154.5,1.61,False,False,1 person
+26,fcz,peak,S03,121.6,1.27,False,False,1 person
+26,fcz,peak,S04,109.8,1.14,False,False,1 person
+26,fcz,peak,S05,96.9,1.01,True,True,1 person
+26,fcz,peak,S06,87.1,0.91,False,False,1 person
+26,fcz,peak,S07,146.0,1.52,False,False,1 person
+26,fcz,peak,S08,73.7,0.77,False,False,1 person
+26,fcz,peak,S09,95.6,1.0,True,True,1 person
+26,fcz,peak,S10,162.2,1.69,False,False,1 person
+26,fcz,peak,S11,82.6,0.86,False,False,1 person
+26,fcz,peak,S12,70.7,0.74,False,False,1 person
+26,fcz,peak,S13,153.0,1.59,False,False,1 person
+26,fcz,peak,S14,119.6,1.24,False,False,1 person
+26,fcz,peak,S15,102.3,1.06,False,False,1 person
+26,fcz,peak,S16,135.0,1.41,False,False,1 person
+26,fcz,peak,S17,180.9,1.88,False,False,1 person
+26,fcz,peak,S19,169.0,1.76,False,False,1 person
+26,fcz,peak,S20,99.6,1.04,True,True,1 person
+26,fcz,peak,S21,101.8,1.06,False,False,1 person
+26,fcz,peak,S23,119.6,1.24,False,False,1 person
+26,fcz,peak,average,95.6,1.0,True,True,average
+26,fcz,harmonic sum,S02,175.0,1.82,False,False,1 person
+26,fcz,harmonic sum,S03,95.8,1.0,True,True,1 person
+26,fcz,harmonic sum,S04,192.4,2.0,False,True,1 person
+26,fcz,harmonic sum,S05,95.9,1.0,True,True,1 person
+26,fcz,harmonic sum,S06,191.7,2.0,False,True,1 person
+26,fcz,harmonic sum,S07,78.6,0.82,False,False,1 person
+26,fcz,harmonic sum,S08,73.7,0.77,False,False,1 person
+26,fcz,harmonic sum,S09,95.8,1.0,True,True,1 person
+26,fcz,harmonic sum,S10,162.6,1.69,False,False,1 person
+26,fcz,harmonic sum,S11,127.9,1.33,False,False,1 person
+26,fcz,harmonic sum,S12,172.0,1.79,False,False,1 person
+26,fcz,harmonic sum,S13,153.8,1.6,False,False,1 person
+26,fcz,harmonic sum,S14,119.9,1.25,False,False,1 person
+26,fcz,harmonic sum,S15,127.7,1.33,False,False,1 person
+26,fcz,harmonic sum,S16,151.8,1.58,False,False,1 person
+26,fcz,harmonic sum,S17,169.5,1.76,False,False,1 person
+26,fcz,harmonic sum,S19,169.8,1.77,False,False,1 person
+26,fcz,harmonic sum,S20,191.6,1.99,False,True,1 person
+26,fcz,harmonic sum,S21,192.2,2.0,False,True,1 person
+26,fcz,harmonic sum,S23,127.8,1.33,False,False,1 person
+26,fcz,harmonic sum,average,95.8,1.0,True,True,average
+26,fcz,autocorrelation,S02,200.0,2.08,False,False,1 person
+26,fcz,autocorrelation,S03,123.4,1.28,False,False,1 person
+26,fcz,autocorrelation,S04,83.5,0.87,False,False,1 person
+26,fcz,autocorrelation,S05,72.0,0.75,False,False,1 person
+26,fcz,autocorrelation,S06,78.6,0.82,False,False,1 person
+26,fcz,autocorrelation,S07,73.8,0.77,False,False,1 person
+26,fcz,autocorrelation,S08,63.6,0.66,False,False,1 person
+26,fcz,autocorrelation,S09,98.1,1.02,True,True,1 person
+26,fcz,autocorrelation,S10,79.3,0.83,False,False,1 person
+26,fcz,autocorrelation,S11,181.8,1.89,False,False,1 person
+26,fcz,autocorrelation,S12,54.1,0.56,False,False,1 person
+26,fcz,autocorrelation,S13,51.2,0.53,False,False,1 person
+26,fcz,autocorrelation,S14,62.0,0.65,False,False,1 person
+26,fcz,autocorrelation,S15,56.1,0.58,False,False,1 person
+26,fcz,autocorrelation,S16,57.8,0.6,False,False,1 person
+26,fcz,autocorrelation,S17,56.7,0.59,False,False,1 person
+26,fcz,autocorrelation,S19,193.5,2.01,False,True,1 person
+26,fcz,autocorrelation,S20,200.0,2.08,False,False,1 person
+26,fcz,autocorrelation,S21,66.0,0.69,False,False,1 person
+26,fcz,autocorrelation,S23,77.8,0.81,False,False,1 person
+26,fcz,autocorrelation,average,64.3,0.67,False,False,average
+26,fcz,comb bank,S02,175.2,1.82,False,False,1 person
+26,fcz,comb bank,S03,96.0,1.0,True,True,1 person
+26,fcz,comb bank,S04,192.1,2.0,False,True,1 person
+26,fcz,comb bank,S05,95.8,1.0,True,True,1 person
+26,fcz,comb bank,S06,96.0,1.0,True,True,1 person
+26,fcz,comb bank,S07,99.3,1.03,True,True,1 person
+26,fcz,comb bank,S08,54.8,0.57,False,False,1 person
+26,fcz,comb bank,S09,96.0,1.0,True,True,1 person
+26,fcz,comb bank,S10,162.9,1.7,False,False,1 person
+26,fcz,comb bank,S11,128.0,1.33,False,False,1 person
+26,fcz,comb bank,S12,54.8,0.57,False,False,1 person
+26,fcz,comb bank,S13,102.2,1.06,False,False,1 person
+26,fcz,comb bank,S14,120.1,1.25,False,False,1 person
+26,fcz,comb bank,S15,92.1,0.96,False,False,1 person
+26,fcz,comb bank,S16,113.8,1.18,False,False,1 person
+26,fcz,comb bank,S17,128.0,1.33,False,False,1 person
+26,fcz,comb bank,S19,96.0,1.0,True,True,1 person
+26,fcz,comb bank,S20,192.0,2.0,False,True,1 person
+26,fcz,comb bank,S21,142.4,1.48,False,False,1 person
+26,fcz,comb bank,S23,76.8,0.8,False,False,1 person
+26,fcz,comb bank,average,96.0,1.0,True,True,average
+26,ged,peak,S02,61.2,0.64,False,False,1 person
+26,ged,peak,S03,143.5,1.49,False,False,1 person
+26,ged,peak,S04,149.0,1.55,False,False,1 person
+26,ged,peak,S05,63.7,0.66,False,False,1 person
+26,ged,peak,S06,143.5,1.49,False,False,1 person
+26,ged,peak,S07,74.4,0.77,False,False,1 person
+26,ged,peak,S08,95.6,1.0,True,True,1 person
+26,ged,peak,S09,95.6,1.0,True,True,1 person
+26,ged,peak,S10,163.7,1.7,False,False,1 person
+26,ged,peak,S11,188.2,1.96,False,True,1 person
+26,ged,peak,S12,95.6,1.0,True,True,1 person
+26,ged,peak,S13,101.8,1.06,False,False,1 person
+26,ged,peak,S14,193.4,2.01,False,True,1 person
+26,ged,peak,S15,115.1,1.2,False,False,1 person
+26,ged,peak,S16,168.0,1.75,False,False,1 person
+26,ged,peak,S17,197.9,2.06,False,True,1 person
+26,ged,peak,S19,158.7,1.65,False,False,1 person
+26,ged,peak,S20,181.9,1.89,False,False,1 person
+26,ged,peak,S21,50.4,0.52,False,False,1 person
+26,ged,peak,S23,136.0,1.42,False,False,1 person
+26,ged,peak,average,143.5,1.49,False,False,average
+26,ged,harmonic sum,S02,192.0,2.0,False,True,1 person
+26,ged,harmonic sum,S03,191.9,2.0,False,True,1 person
+26,ged,harmonic sum,S04,192.4,2.0,False,True,1 person
+26,ged,harmonic sum,S05,191.6,1.99,False,True,1 person
+26,ged,harmonic sum,S06,191.5,1.99,False,True,1 person
+26,ged,harmonic sum,S07,182.7,1.9,False,False,1 person
+26,ged,harmonic sum,S08,96.0,1.0,True,True,1 person
+26,ged,harmonic sum,S09,95.8,1.0,True,True,1 person
+26,ged,harmonic sum,S10,154.7,1.61,False,False,1 person
+26,ged,harmonic sum,S11,191.7,2.0,False,True,1 person
+26,ged,harmonic sum,S12,128.2,1.33,False,False,1 person
+26,ged,harmonic sum,S13,114.2,1.19,False,False,1 person
+26,ged,harmonic sum,S14,128.3,1.34,False,False,1 person
+26,ged,harmonic sum,S15,127.7,1.33,False,False,1 person
+26,ged,harmonic sum,S16,191.6,1.99,False,True,1 person
+26,ged,harmonic sum,S17,192.1,2.0,False,True,1 person
+26,ged,harmonic sum,S19,187.8,1.95,False,True,1 person
+26,ged,harmonic sum,S20,191.7,2.0,False,True,1 person
+26,ged,harmonic sum,S21,95.9,1.0,True,True,1 person
+26,ged,harmonic sum,S23,95.8,1.0,True,True,1 person
+26,ged,harmonic sum,average,95.8,1.0,True,True,average
+26,ged,autocorrelation,S02,57.2,0.6,False,False,1 person
+26,ged,autocorrelation,S03,118.4,1.23,False,False,1 person
+26,ged,autocorrelation,S04,76.3,0.79,False,False,1 person
+26,ged,autocorrelation,S05,63.2,0.66,False,False,1 person
+26,ged,autocorrelation,S06,78.3,0.81,False,False,1 person
+26,ged,autocorrelation,S07,90.8,0.95,False,False,1 person
+26,ged,autocorrelation,S08,97.9,1.02,True,True,1 person
+26,ged,autocorrelation,S09,76.8,0.8,False,False,1 person
+26,ged,autocorrelation,S10,80.3,0.84,False,False,1 person
+26,ged,autocorrelation,S11,99.8,1.04,True,True,1 person
+26,ged,autocorrelation,S12,55.0,0.57,False,False,1 person
+26,ged,autocorrelation,S13,90.4,0.94,False,False,1 person
+26,ged,autocorrelation,S14,124.0,1.29,False,False,1 person
+26,ged,autocorrelation,S15,132.0,1.37,False,False,1 person
+26,ged,autocorrelation,S16,64.1,0.67,False,False,1 person
+26,ged,autocorrelation,S17,115.0,1.2,False,False,1 person
+26,ged,autocorrelation,S19,57.3,0.6,False,False,1 person
+26,ged,autocorrelation,S20,190.8,1.99,False,True,1 person
+26,ged,autocorrelation,S21,75.3,0.78,False,False,1 person
+26,ged,autocorrelation,S23,197.2,2.05,False,True,1 person
+26,ged,autocorrelation,average,128.8,1.34,False,False,average
+26,ged,comb bank,S02,58.5,0.61,False,False,1 person
+26,ged,comb bank,S03,96.0,1.0,True,True,1 person
+26,ged,comb bank,S04,96.0,1.0,True,True,1 person
+26,ged,comb bank,S05,64.0,0.67,False,False,1 person
+26,ged,comb bank,S06,76.8,0.8,False,False,1 person
+26,ged,comb bank,S07,103.9,1.08,False,False,1 person
+26,ged,comb bank,S08,96.0,1.0,True,True,1 person
+26,ged,comb bank,S09,96.0,1.0,True,True,1 person
+26,ged,comb bank,S10,164.3,1.71,False,False,1 person
+26,ged,comb bank,S11,192.0,2.0,False,True,1 person
+26,ged,comb bank,S12,128.0,1.33,False,False,1 person
+26,ged,comb bank,S13,155.1,1.61,False,False,1 person
+26,ged,comb bank,S14,180.3,1.88,False,False,1 person
+26,ged,comb bank,S15,128.0,1.33,False,False,1 person
+26,ged,comb bank,S16,192.0,2.0,False,True,1 person
+26,ged,comb bank,S17,64.0,0.67,False,False,1 person
+26,ged,comb bank,S19,96.0,1.0,True,True,1 person
+26,ged,comb bank,S20,192.0,2.0,False,True,1 person
+26,ged,comb bank,S21,128.0,1.33,False,False,1 person
+26,ged,comb bank,S23,96.0,1.0,True,True,1 person
+26,ged,comb bank,average,96.0,1.0,True,True,average
+27,fcz,peak,S02,141.5,1.3,False,False,1 person
+27,fcz,peak,S03,163.0,1.5,False,False,1 person
+27,fcz,peak,S04,108.6,1.0,True,True,1 person
+27,fcz,peak,S05,196.9,1.81,False,False,1 person
+27,fcz,peak,S06,121.8,1.12,False,False,1 person
+27,fcz,peak,S07,53.4,0.49,False,True,1 person
+27,fcz,peak,S08,102.1,0.94,False,False,1 person
+27,fcz,peak,S09,108.6,1.0,True,True,1 person
+27,fcz,peak,S10,168.5,1.55,False,False,1 person
+27,fcz,peak,S11,108.6,1.0,True,True,1 person
+27,fcz,peak,S12,109.3,1.0,True,True,1 person
+27,fcz,peak,S13,86.4,0.79,False,False,1 person
+27,fcz,peak,S14,135.0,1.24,False,False,1 person
+27,fcz,peak,S15,163.0,1.5,False,False,1 person
+27,fcz,peak,S16,177.4,1.63,False,False,1 person
+27,fcz,peak,S17,123.3,1.13,False,False,1 person
+27,fcz,peak,S19,116.6,1.07,False,False,1 person
+27,fcz,peak,S20,183.9,1.69,False,False,1 person
+27,fcz,peak,S21,72.2,0.66,False,False,1 person
+27,fcz,peak,S23,55.2,0.51,False,True,1 person
+27,fcz,peak,average,108.6,1.0,True,True,average
+27,fcz,harmonic sum,S02,142.1,1.3,False,False,1 person
+27,fcz,harmonic sum,S03,108.8,1.0,True,True,1 person
+27,fcz,harmonic sum,S04,163.5,1.5,False,False,1 person
+27,fcz,harmonic sum,S05,197.2,1.81,False,False,1 person
+27,fcz,harmonic sum,S06,109.1,1.0,True,True,1 person
+27,fcz,harmonic sum,S07,127.4,1.17,False,False,1 person
+27,fcz,harmonic sum,S08,102.3,0.94,False,False,1 person
+27,fcz,harmonic sum,S09,54.4,0.5,False,True,1 person
+27,fcz,harmonic sum,S10,95.5,0.88,False,False,1 person
+27,fcz,harmonic sum,S11,54.4,0.5,False,True,1 person
+27,fcz,harmonic sum,S12,109.3,1.0,True,True,1 person
+27,fcz,harmonic sum,S13,123.2,1.13,False,False,1 person
+27,fcz,harmonic sum,S14,183.9,1.69,False,False,1 person
+27,fcz,harmonic sum,S15,54.4,0.5,False,True,1 person
+27,fcz,harmonic sum,S16,197.5,1.81,False,False,1 person
+27,fcz,harmonic sum,S17,164.2,1.51,False,False,1 person
+27,fcz,harmonic sum,S19,99.9,0.92,False,False,1 person
+27,fcz,harmonic sum,S20,163.6,1.5,False,False,1 person
+27,fcz,harmonic sum,S21,106.1,0.97,True,True,1 person
+27,fcz,harmonic sum,S23,108.8,1.0,True,True,1 person
+27,fcz,harmonic sum,average,108.8,1.0,True,True,average
+27,fcz,autocorrelation,S02,139.2,1.28,False,False,1 person
+27,fcz,autocorrelation,S03,52.6,0.48,False,True,1 person
+27,fcz,autocorrelation,S04,54.6,0.5,False,True,1 person
+27,fcz,autocorrelation,S05,54.7,0.5,False,True,1 person
+27,fcz,autocorrelation,S06,100.0,0.92,False,False,1 person
+27,fcz,autocorrelation,S07,102.0,0.94,False,False,1 person
+27,fcz,autocorrelation,S08,134.0,1.23,False,False,1 person
+27,fcz,autocorrelation,S09,96.7,0.89,False,False,1 person
+27,fcz,autocorrelation,S10,72.9,0.67,False,False,1 person
+27,fcz,autocorrelation,S11,53.9,0.49,False,True,1 person
+27,fcz,autocorrelation,S12,52.0,0.48,False,False,1 person
+27,fcz,autocorrelation,S13,97.2,0.89,False,False,1 person
+27,fcz,autocorrelation,S14,181.6,1.67,False,False,1 person
+27,fcz,autocorrelation,S15,52.8,0.48,False,True,1 person
+27,fcz,autocorrelation,S16,62.9,0.58,False,False,1 person
+27,fcz,autocorrelation,S17,55.5,0.51,False,True,1 person
+27,fcz,autocorrelation,S19,168.0,1.54,False,False,1 person
+27,fcz,autocorrelation,S20,63.3,0.58,False,False,1 person
+27,fcz,autocorrelation,S21,63.9,0.59,False,False,1 person
+27,fcz,autocorrelation,S23,200.0,1.83,False,False,1 person
+27,fcz,autocorrelation,average,54.3,0.5,False,True,average
+27,fcz,comb bank,S02,142.4,1.31,False,False,1 person
+27,fcz,comb bank,S03,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S04,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S05,147.9,1.36,False,False,1 person
+27,fcz,comb bank,S06,109.0,1.0,True,True,1 person
+27,fcz,comb bank,S07,55.2,0.51,False,True,1 person
+27,fcz,comb bank,S08,102.5,0.94,False,False,1 person
+27,fcz,comb bank,S09,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S10,95.8,0.88,False,False,1 person
+27,fcz,comb bank,S11,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S12,114.5,1.05,False,False,1 person
+27,fcz,comb bank,S13,107.7,0.99,True,True,1 person
+27,fcz,comb bank,S14,183.9,1.69,False,False,1 person
+27,fcz,comb bank,S15,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S16,52.1,0.48,False,False,1 person
+27,fcz,comb bank,S17,123.4,1.13,False,False,1 person
+27,fcz,comb bank,S19,100.1,0.92,False,False,1 person
+27,fcz,comb bank,S20,54.5,0.5,False,True,1 person
+27,fcz,comb bank,S21,116.9,1.07,False,False,1 person
+27,fcz,comb bank,S23,54.5,0.5,False,True,1 person
+27,fcz,comb bank,average,54.5,0.5,False,True,average
+27,ged,peak,S02,53.7,0.49,False,True,1 person
+27,ged,peak,S03,163.0,1.5,False,False,1 person
+27,ged,peak,S04,132.3,1.21,False,False,1 person
+27,ged,peak,S05,79.6,0.73,False,False,1 person
+27,ged,peak,S06,95.9,0.88,False,False,1 person
+27,ged,peak,S07,169.2,1.55,False,False,1 person
+27,ged,peak,S08,127.0,1.16,False,False,1 person
+27,ged,peak,S09,108.6,1.0,True,True,1 person
+27,ged,peak,S10,136.5,1.25,False,False,1 person
+27,ged,peak,S11,107.6,0.99,True,True,1 person
+27,ged,peak,S12,131.5,1.21,False,False,1 person
+27,ged,peak,S13,80.4,0.74,False,False,1 person
+27,ged,peak,S14,98.6,0.9,False,False,1 person
+27,ged,peak,S15,104.3,0.96,False,False,1 person
+27,ged,peak,S16,163.0,1.5,False,False,1 person
+27,ged,peak,S17,147.8,1.36,False,False,1 person
+27,ged,peak,S19,116.6,1.07,False,False,1 person
+27,ged,peak,S20,74.4,0.68,False,False,1 person
+27,ged,peak,S21,142.0,1.3,False,False,1 person
+27,ged,peak,S23,80.6,0.74,False,False,1 person
+27,ged,peak,average,163.0,1.5,False,False,average
+27,ged,harmonic sum,S02,142.3,1.31,False,False,1 person
+27,ged,harmonic sum,S03,54.4,0.5,False,True,1 person
+27,ged,harmonic sum,S04,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S05,163.4,1.5,False,False,1 person
+27,ged,harmonic sum,S06,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S07,169.9,1.56,False,False,1 person
+27,ged,harmonic sum,S08,160.3,1.47,False,False,1 person
+27,ged,harmonic sum,S09,54.4,0.5,False,True,1 person
+27,ged,harmonic sum,S10,137.1,1.26,False,False,1 person
+27,ged,harmonic sum,S11,109.0,1.0,True,True,1 person
+27,ged,harmonic sum,S12,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S13,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S14,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S15,108.8,1.0,True,True,1 person
+27,ged,harmonic sum,S16,193.0,1.77,False,False,1 person
+27,ged,harmonic sum,S17,108.7,1.0,True,True,1 person
+27,ged,harmonic sum,S19,138.1,1.27,False,False,1 person
+27,ged,harmonic sum,S20,153.7,1.41,False,False,1 person
+27,ged,harmonic sum,S21,109.1,1.0,True,True,1 person
+27,ged,harmonic sum,S23,145.0,1.33,False,False,1 person
+27,ged,harmonic sum,average,108.8,1.0,True,True,average
+27,ged,autocorrelation,S02,72.5,0.67,False,False,1 person
+27,ged,autocorrelation,S03,133.7,1.23,False,False,1 person
+27,ged,autocorrelation,S04,53.8,0.49,False,True,1 person
+27,ged,autocorrelation,S05,74.3,0.68,False,False,1 person
+27,ged,autocorrelation,S06,54.8,0.5,False,True,1 person
+27,ged,autocorrelation,S07,165.6,1.52,False,False,1 person
+27,ged,autocorrelation,S08,69.0,0.63,False,False,1 person
+27,ged,autocorrelation,S09,71.3,0.65,False,False,1 person
+27,ged,autocorrelation,S10,68.2,0.63,False,False,1 person
+27,ged,autocorrelation,S11,106.4,0.98,True,True,1 person
+27,ged,autocorrelation,S12,142.7,1.31,False,False,1 person
+27,ged,autocorrelation,S13,80.2,0.74,False,False,1 person
+27,ged,autocorrelation,S14,120.4,1.1,False,False,1 person
+27,ged,autocorrelation,S15,54.0,0.5,False,True,1 person
+27,ged,autocorrelation,S16,52.8,0.48,False,True,1 person
+27,ged,autocorrelation,S17,94.1,0.86,False,False,1 person
+27,ged,autocorrelation,S19,132.7,1.22,False,False,1 person
+27,ged,autocorrelation,S20,63.8,0.59,False,False,1 person
+27,ged,autocorrelation,S21,110.3,1.01,True,True,1 person
+27,ged,autocorrelation,S23,110.6,1.01,True,True,1 person
+27,ged,autocorrelation,average,54.3,0.5,False,True,average
+27,ged,comb bank,S02,85.2,0.78,False,False,1 person
+27,ged,comb bank,S03,54.5,0.5,False,True,1 person
+27,ged,comb bank,S04,54.5,0.5,False,True,1 person
+27,ged,comb bank,S05,54.5,0.5,False,True,1 person
+27,ged,comb bank,S06,109.0,1.0,True,True,1 person
+27,ged,comb bank,S07,170.2,1.56,False,False,1 person
+27,ged,comb bank,S08,136.6,1.25,False,False,1 person
+27,ged,comb bank,S09,54.5,0.5,False,True,1 person
+27,ged,comb bank,S10,137.5,1.26,False,False,1 person
+27,ged,comb bank,S11,109.0,1.0,True,True,1 person
+27,ged,comb bank,S12,54.5,0.5,False,True,1 person
+27,ged,comb bank,S13,54.5,0.5,False,True,1 person
+27,ged,comb bank,S14,54.5,0.5,False,True,1 person
+27,ged,comb bank,S15,54.5,0.5,False,True,1 person
+27,ged,comb bank,S16,54.5,0.5,False,True,1 person
+27,ged,comb bank,S17,54.5,0.5,False,True,1 person
+27,ged,comb bank,S19,137.8,1.26,False,False,1 person
+27,ged,comb bank,S20,109.0,1.0,True,True,1 person
+27,ged,comb bank,S21,54.5,0.5,False,True,1 person
+27,ged,comb bank,S23,54.5,0.5,False,True,1 person
+27,ged,comb bank,average,54.5,0.5,False,True,average
+28,fcz,peak,S02,59.2,0.49,False,True,1 person
+28,fcz,peak,S03,106.1,0.88,False,False,1 person
+28,fcz,peak,S04,131.3,1.09,False,False,1 person
+28,fcz,peak,S05,89.6,0.75,False,False,1 person
+28,fcz,peak,S06,170.0,1.41,False,False,1 person
+28,fcz,peak,S07,171.0,1.42,False,False,1 person
+28,fcz,peak,S08,82.6,0.69,False,False,1 person
+28,fcz,peak,S09,53.4,0.44,False,False,1 person
+28,fcz,peak,S10,179.4,1.49,False,False,1 person
+28,fcz,peak,S11,95.4,0.79,False,False,1 person
+28,fcz,peak,S12,104.1,0.87,False,False,1 person
+28,fcz,peak,S13,197.2,1.64,False,False,1 person
+28,fcz,peak,S14,164.5,1.37,False,False,1 person
+28,fcz,peak,S15,185.4,1.54,False,False,1 person
+28,fcz,peak,S16,68.4,0.57,False,False,1 person
+28,fcz,peak,S17,92.6,0.77,False,False,1 person
+28,fcz,peak,S19,167.5,1.39,False,False,1 person
+28,fcz,peak,S20,180.4,1.5,False,False,1 person
+28,fcz,peak,S21,62.7,0.52,False,False,1 person
+28,fcz,peak,S23,149.0,1.24,False,False,1 person
+28,fcz,peak,average,179.4,1.49,False,False,average
+28,fcz,harmonic sum,S02,180.1,1.5,False,False,1 person
+28,fcz,harmonic sum,S03,159.9,1.33,False,False,1 person
+28,fcz,harmonic sum,S04,168.7,1.4,False,False,1 person
+28,fcz,harmonic sum,S05,119.8,1.0,True,True,1 person
+28,fcz,harmonic sum,S06,170.7,1.42,False,False,1 person
+28,fcz,harmonic sum,S07,127.3,1.06,False,False,1 person
+28,fcz,harmonic sum,S08,58.2,0.48,False,True,1 person
+28,fcz,harmonic sum,S09,197.6,1.64,False,False,1 person
+28,fcz,harmonic sum,S10,91.0,0.76,False,False,1 person
+28,fcz,harmonic sum,S11,87.3,0.73,False,False,1 person
+28,fcz,harmonic sum,S12,104.8,0.87,False,False,1 person
+28,fcz,harmonic sum,S13,157.7,1.31,False,False,1 person
+28,fcz,harmonic sum,S14,82.3,0.68,False,False,1 person
+28,fcz,harmonic sum,S15,178.3,1.48,False,False,1 person
+28,fcz,harmonic sum,S16,160.0,1.33,False,False,1 person
+28,fcz,harmonic sum,S17,160.2,1.33,False,False,1 person
+28,fcz,harmonic sum,S19,152.0,1.26,False,False,1 person
+28,fcz,harmonic sum,S20,159.6,1.33,False,False,1 person
+28,fcz,harmonic sum,S21,167.9,1.4,False,False,1 person
+28,fcz,harmonic sum,S23,149.7,1.25,False,False,1 person
+28,fcz,harmonic sum,average,119.8,1.0,True,True,average
+28,fcz,autocorrelation,S02,84.3,0.7,False,False,1 person
+28,fcz,autocorrelation,S03,118.4,0.99,True,True,1 person
+28,fcz,autocorrelation,S04,67.3,0.56,False,False,1 person
+28,fcz,autocorrelation,S05,71.0,0.59,False,False,1 person
+28,fcz,autocorrelation,S06,95.0,0.79,False,False,1 person
+28,fcz,autocorrelation,S07,88.8,0.74,False,False,1 person
+28,fcz,autocorrelation,S08,120.4,1.0,True,True,1 person
+28,fcz,autocorrelation,S09,59.7,0.5,False,True,1 person
+28,fcz,autocorrelation,S10,99.2,0.83,False,False,1 person
+28,fcz,autocorrelation,S11,150.8,1.25,False,False,1 person
+28,fcz,autocorrelation,S12,98.9,0.82,False,False,1 person
+28,fcz,autocorrelation,S13,92.1,0.77,False,False,1 person
+28,fcz,autocorrelation,S14,73.4,0.61,False,False,1 person
+28,fcz,autocorrelation,S15,93.0,0.77,False,False,1 person
+28,fcz,autocorrelation,S16,78.5,0.65,False,False,1 person
+28,fcz,autocorrelation,S17,54.1,0.45,False,False,1 person
+28,fcz,autocorrelation,S19,157.1,1.31,False,False,1 person
+28,fcz,autocorrelation,S20,119.5,0.99,True,True,1 person
+28,fcz,autocorrelation,S21,55.6,0.46,False,False,1 person
+28,fcz,autocorrelation,S23,145.1,1.21,False,False,1 person
+28,fcz,autocorrelation,average,59.9,0.5,False,True,average
+28,fcz,comb bank,S02,60.0,0.5,False,True,1 person
+28,fcz,comb bank,S03,160.0,1.33,False,False,1 person
+28,fcz,comb bank,S04,168.8,1.4,False,False,1 person
+28,fcz,comb bank,S05,96.0,0.8,False,False,1 person
+28,fcz,comb bank,S06,106.1,0.88,False,False,1 person
+28,fcz,comb bank,S07,134.6,1.12,False,False,1 person
+28,fcz,comb bank,S08,58.3,0.49,False,True,1 person
+28,fcz,comb bank,S09,116.3,0.97,True,True,1 person
+28,fcz,comb bank,S10,180.1,1.5,False,False,1 person
+28,fcz,comb bank,S11,149.7,1.25,False,False,1 person
+28,fcz,comb bank,S12,75.1,0.62,False,False,1 person
+28,fcz,comb bank,S13,179.9,1.5,False,False,1 person
+28,fcz,comb bank,S14,165.0,1.37,False,False,1 person
+28,fcz,comb bank,S15,60.0,0.5,False,True,1 person
+28,fcz,comb bank,S16,93.7,0.78,False,False,1 person
+28,fcz,comb bank,S17,160.0,1.33,False,False,1 person
+28,fcz,comb bank,S19,152.0,1.26,False,False,1 person
+28,fcz,comb bank,S20,120.0,1.0,True,True,1 person
+28,fcz,comb bank,S21,170.9,1.42,False,False,1 person
+28,fcz,comb bank,S23,52.1,0.43,False,False,1 person
+28,fcz,comb bank,average,60.0,0.5,False,True,average
+28,ged,peak,S02,59.4,0.49,False,True,1 person
+28,ged,peak,S03,106.1,0.88,False,False,1 person
+28,ged,peak,S04,99.4,0.83,False,False,1 person
+28,ged,peak,S05,66.2,0.55,False,False,1 person
+28,ged,peak,S06,199.7,1.66,False,False,1 person
+28,ged,peak,S07,197.2,1.64,False,False,1 person
+28,ged,peak,S08,52.9,0.44,False,False,1 person
+28,ged,peak,S09,179.9,1.5,False,False,1 person
+28,ged,peak,S10,179.4,1.49,False,False,1 person
+28,ged,peak,S11,69.9,0.58,False,False,1 person
+28,ged,peak,S12,74.7,0.62,False,False,1 person
+28,ged,peak,S13,133.3,1.11,False,False,1 person
+28,ged,peak,S14,107.6,0.9,False,False,1 person
+28,ged,peak,S15,87.6,0.73,False,False,1 person
+28,ged,peak,S16,84.6,0.7,False,False,1 person
+28,ged,peak,S17,172.0,1.43,False,False,1 person
+28,ged,peak,S19,97.4,0.81,False,False,1 person
+28,ged,peak,S20,168.0,1.4,False,False,1 person
+28,ged,peak,S21,96.9,0.81,False,False,1 person
+28,ged,peak,S23,79.4,0.66,False,False,1 person
+28,ged,peak,average,179.4,1.49,False,False,average
+28,ged,harmonic sum,S02,159.7,1.33,False,False,1 person
+28,ged,harmonic sum,S03,119.7,1.0,True,True,1 person
+28,ged,harmonic sum,S04,169.2,1.41,False,False,1 person
+28,ged,harmonic sum,S05,159.9,1.33,False,False,1 person
+28,ged,harmonic sum,S06,119.7,1.0,True,True,1 person
+28,ged,harmonic sum,S07,198.3,1.65,False,False,1 person
+28,ged,harmonic sum,S08,53.2,0.44,False,False,1 person
+28,ged,harmonic sum,S09,120.1,1.0,True,True,1 person
+28,ged,harmonic sum,S10,179.4,1.49,False,False,1 person
+28,ged,harmonic sum,S11,120.3,1.0,True,True,1 person
+28,ged,harmonic sum,S12,120.1,1.0,True,True,1 person
+28,ged,harmonic sum,S13,119.7,1.0,True,True,1 person
+28,ged,harmonic sum,S14,119.7,1.0,True,True,1 person
+28,ged,harmonic sum,S15,59.9,0.5,False,True,1 person
+28,ged,harmonic sum,S16,159.6,1.33,False,False,1 person
+28,ged,harmonic sum,S17,119.7,1.0,True,True,1 person
+28,ged,harmonic sum,S19,190.8,1.59,False,False,1 person
+28,ged,harmonic sum,S20,159.7,1.33,False,False,1 person
+28,ged,harmonic sum,S21,123.8,1.03,True,True,1 person
+28,ged,harmonic sum,S23,160.2,1.33,False,False,1 person
+28,ged,harmonic sum,average,119.7,1.0,True,True,average
+28,ged,autocorrelation,S02,53.6,0.45,False,False,1 person
+28,ged,autocorrelation,S03,86.7,0.72,False,False,1 person
+28,ged,autocorrelation,S04,85.4,0.71,False,False,1 person
+28,ged,autocorrelation,S05,54.2,0.45,False,False,1 person
+28,ged,autocorrelation,S06,80.4,0.67,False,False,1 person
+28,ged,autocorrelation,S07,158.3,1.32,False,False,1 person
+28,ged,autocorrelation,S08,57.6,0.48,False,False,1 person
+28,ged,autocorrelation,S09,81.5,0.68,False,False,1 person
+28,ged,autocorrelation,S10,99.5,0.83,False,False,1 person
+28,ged,autocorrelation,S11,60.4,0.5,False,True,1 person
+28,ged,autocorrelation,S12,52.2,0.43,False,False,1 person
+28,ged,autocorrelation,S13,129.6,1.08,False,False,1 person
+28,ged,autocorrelation,S14,59.8,0.5,False,True,1 person
+28,ged,autocorrelation,S15,60.2,0.5,False,True,1 person
+28,ged,autocorrelation,S16,80.0,0.67,False,False,1 person
+28,ged,autocorrelation,S17,101.5,0.84,False,False,1 person
+28,ged,autocorrelation,S19,70.1,0.58,False,False,1 person
+28,ged,autocorrelation,S20,60.0,0.5,False,True,1 person
+28,ged,autocorrelation,S21,91.0,0.76,False,False,1 person
+28,ged,autocorrelation,S23,70.1,0.58,False,False,1 person
+28,ged,autocorrelation,average,59.9,0.5,False,True,average
+28,ged,comb bank,S02,60.0,0.5,False,True,1 person
+28,ged,comb bank,S03,60.0,0.5,False,True,1 person
+28,ged,comb bank,S04,131.3,1.09,False,False,1 person
+28,ged,comb bank,S05,160.0,1.33,False,False,1 person
+28,ged,comb bank,S06,120.0,1.0,True,True,1 person
+28,ged,comb bank,S07,65.9,0.55,False,False,1 person
+28,ged,comb bank,S08,52.8,0.44,False,False,1 person
+28,ged,comb bank,S09,60.0,0.5,False,True,1 person
+28,ged,comb bank,S10,60.0,0.5,False,True,1 person
+28,ged,comb bank,S11,160.0,1.33,False,False,1 person
+28,ged,comb bank,S12,60.0,0.5,False,True,1 person
+28,ged,comb bank,S13,60.0,0.5,False,True,1 person
+28,ged,comb bank,S14,60.0,0.5,False,True,1 person
+28,ged,comb bank,S15,60.0,0.5,False,True,1 person
+28,ged,comb bank,S16,160.0,1.33,False,False,1 person
+28,ged,comb bank,S17,60.0,0.5,False,True,1 person
+28,ged,comb bank,S19,80.0,0.67,False,False,1 person
+28,ged,comb bank,S20,60.0,0.5,False,True,1 person
+28,ged,comb bank,S21,120.2,1.0,True,True,1 person
+28,ged,comb bank,S23,60.0,0.5,False,True,1 person
+28,ged,comb bank,average,60.0,0.5,False,True,average
+29,fcz,peak,S02,128.0,1.0,True,True,1 person
+29,fcz,peak,S03,74.4,0.58,False,False,1 person
+29,fcz,peak,S04,128.0,1.0,True,True,1 person
+29,fcz,peak,S05,173.7,1.35,False,False,1 person
+29,fcz,peak,S06,88.4,0.69,False,False,1 person
+29,fcz,peak,S07,89.9,0.7,False,False,1 person
+29,fcz,peak,S08,123.3,0.96,False,False,1 person
+29,fcz,peak,S09,128.0,1.0,True,True,1 person
+29,fcz,peak,S10,111.8,0.87,False,False,1 person
+29,fcz,peak,S11,70.9,0.55,False,False,1 person
+29,fcz,peak,S12,82.1,0.64,False,False,1 person
+29,fcz,peak,S13,186.4,1.45,False,False,1 person
+29,fcz,peak,S14,81.9,0.64,False,False,1 person
+29,fcz,peak,S15,192.4,1.5,False,False,1 person
+29,fcz,peak,S16,51.4,0.4,False,False,1 person
+29,fcz,peak,S17,195.4,1.52,False,False,1 person
+29,fcz,peak,S19,167.0,1.3,False,False,1 person
+29,fcz,peak,S20,112.1,0.87,False,False,1 person
+29,fcz,peak,S21,193.4,1.51,False,False,1 person
+29,fcz,peak,S23,191.4,1.49,False,False,1 person
+29,fcz,peak,average,128.0,1.0,True,True,average
+29,fcz,harmonic sum,S02,128.8,1.0,True,True,1 person
+29,fcz,harmonic sum,S03,180.9,1.41,False,False,1 person
+29,fcz,harmonic sum,S04,171.0,1.33,False,False,1 person
+29,fcz,harmonic sum,S05,128.3,1.0,True,True,1 person
+29,fcz,harmonic sum,S06,128.3,1.0,True,True,1 person
+29,fcz,harmonic sum,S07,90.0,0.7,False,False,1 person
+29,fcz,harmonic sum,S08,128.4,1.0,True,True,1 person
+29,fcz,harmonic sum,S09,128.7,1.0,True,True,1 person
+29,fcz,harmonic sum,S10,195.6,1.52,False,False,1 person
+29,fcz,harmonic sum,S11,128.3,1.0,True,True,1 person
+29,fcz,harmonic sum,S12,171.5,1.33,False,False,1 person
+29,fcz,harmonic sum,S13,128.3,1.0,True,True,1 person
+29,fcz,harmonic sum,S14,171.2,1.33,False,False,1 person
+29,fcz,harmonic sum,S15,128.3,1.0,True,True,1 person
+29,fcz,harmonic sum,S16,164.7,1.28,False,False,1 person
+29,fcz,harmonic sum,S17,171.0,1.33,False,False,1 person
+29,fcz,harmonic sum,S19,83.1,0.65,False,False,1 person
+29,fcz,harmonic sum,S20,171.5,1.33,False,False,1 person
+29,fcz,harmonic sum,S21,193.4,1.51,False,False,1 person
+29,fcz,harmonic sum,S23,171.7,1.34,False,False,1 person
+29,fcz,harmonic sum,average,128.3,1.0,True,True,average
+29,fcz,autocorrelation,S02,129.9,1.01,True,True,1 person
+29,fcz,autocorrelation,S03,89.5,0.7,False,False,1 person
+29,fcz,autocorrelation,S04,80.0,0.62,False,False,1 person
+29,fcz,autocorrelation,S05,129.9,1.01,True,True,1 person
+29,fcz,autocorrelation,S06,90.3,0.7,False,False,1 person
+29,fcz,autocorrelation,S07,65.1,0.51,False,True,1 person
+29,fcz,autocorrelation,S08,62.6,0.49,False,True,1 person
+29,fcz,autocorrelation,S09,62.9,0.49,False,True,1 person
+29,fcz,autocorrelation,S10,103.9,0.81,False,False,1 person
+29,fcz,autocorrelation,S11,129.8,1.01,True,True,1 person
+29,fcz,autocorrelation,S12,103.0,0.8,False,False,1 person
+29,fcz,autocorrelation,S13,182.3,1.42,False,False,1 person
+29,fcz,autocorrelation,S14,72.2,0.56,False,False,1 person
+29,fcz,autocorrelation,S15,85.2,0.66,False,False,1 person
+29,fcz,autocorrelation,S16,81.8,0.64,False,False,1 person
+29,fcz,autocorrelation,S17,63.8,0.5,False,True,1 person
+29,fcz,autocorrelation,S19,57.9,0.45,False,False,1 person
+29,fcz,autocorrelation,S20,73.3,0.57,False,False,1 person
+29,fcz,autocorrelation,S21,64.0,0.5,False,True,1 person
+29,fcz,autocorrelation,S23,73.3,0.57,False,False,1 person
+29,fcz,autocorrelation,average,132.1,1.03,True,True,average
+29,fcz,comb bank,S02,85.7,0.67,False,False,1 person
+29,fcz,comb bank,S03,171.4,1.33,False,False,1 person
+29,fcz,comb bank,S04,61.6,0.48,False,False,1 person
+29,fcz,comb bank,S05,128.6,1.0,True,True,1 person
+29,fcz,comb bank,S06,128.6,1.0,True,True,1 person
+29,fcz,comb bank,S07,55.4,0.43,False,False,1 person
+29,fcz,comb bank,S08,128.6,1.0,True,True,1 person
+29,fcz,comb bank,S09,64.3,0.5,False,True,1 person
+29,fcz,comb bank,S10,105.1,0.82,False,False,1 person
+29,fcz,comb bank,S11,128.5,1.0,True,True,1 person
+29,fcz,comb bank,S12,171.4,1.33,False,False,1 person
+29,fcz,comb bank,S13,128.6,1.0,True,True,1 person
+29,fcz,comb bank,S14,171.4,1.33,False,False,1 person
+29,fcz,comb bank,S15,152.4,1.19,False,False,1 person
+29,fcz,comb bank,S16,195.9,1.52,False,False,1 person
+29,fcz,comb bank,S17,128.6,1.0,True,True,1 person
+29,fcz,comb bank,S19,124.5,0.97,True,True,1 person
+29,fcz,comb bank,S20,171.4,1.33,False,False,1 person
+29,fcz,comb bank,S21,122.7,0.95,False,False,1 person
+29,fcz,comb bank,S23,171.4,1.33,False,False,1 person
+29,fcz,comb bank,average,128.6,1.0,True,True,average
+29,ged,peak,S02,68.9,0.54,False,False,1 person
+29,ged,peak,S03,185.2,1.44,False,False,1 person
+29,ged,peak,S04,96.6,0.75,False,False,1 person
+29,ged,peak,S05,141.3,1.1,False,False,1 person
+29,ged,peak,S06,128.0,1.0,True,True,1 person
+29,ged,peak,S07,149.5,1.16,False,False,1 person
+29,ged,peak,S08,50.0,0.39,False,False,1 person
+29,ged,peak,S09,128.0,1.0,True,True,1 person
+29,ged,peak,S10,158.2,1.23,False,False,1 person
+29,ged,peak,S11,132.8,1.03,True,True,1 person
+29,ged,peak,S12,161.5,1.26,False,False,1 person
+29,ged,peak,S13,97.4,0.76,False,False,1 person
+29,ged,peak,S14,136.3,1.06,False,False,1 person
+29,ged,peak,S15,62.2,0.48,False,True,1 person
+29,ged,peak,S16,172.0,1.34,False,False,1 person
+29,ged,peak,S17,127.5,0.99,True,True,1 person
+29,ged,peak,S19,92.6,0.72,False,False,1 person
+29,ged,peak,S20,159.7,1.24,False,False,1 person
+29,ged,peak,S21,81.9,0.64,False,False,1 person
+29,ged,peak,S23,63.4,0.49,False,True,1 person
+29,ged,peak,average,128.0,1.0,True,True,average
+29,ged,harmonic sum,S02,128.8,1.0,True,True,1 person
+29,ged,harmonic sum,S03,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S04,171.1,1.33,False,False,1 person
+29,ged,harmonic sum,S05,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S06,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S07,109.3,0.85,False,False,1 person
+29,ged,harmonic sum,S08,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S09,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S10,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S11,128.8,1.0,True,True,1 person
+29,ged,harmonic sum,S12,171.3,1.33,False,False,1 person
+29,ged,harmonic sum,S13,128.7,1.0,True,True,1 person
+29,ged,harmonic sum,S14,171.0,1.33,False,False,1 person
+29,ged,harmonic sum,S15,171.0,1.33,False,False,1 person
+29,ged,harmonic sum,S16,128.6,1.0,True,True,1 person
+29,ged,harmonic sum,S17,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,S19,174.5,1.36,False,False,1 person
+29,ged,harmonic sum,S20,171.5,1.33,False,False,1 person
+29,ged,harmonic sum,S21,188.7,1.47,False,False,1 person
+29,ged,harmonic sum,S23,128.3,1.0,True,True,1 person
+29,ged,harmonic sum,average,128.3,1.0,True,True,average
+29,ged,autocorrelation,S02,168.2,1.31,False,False,1 person
+29,ged,autocorrelation,S03,73.4,0.57,False,False,1 person
+29,ged,autocorrelation,S04,107.5,0.84,False,False,1 person
+29,ged,autocorrelation,S05,168.2,1.31,False,False,1 person
+29,ged,autocorrelation,S06,102.7,0.8,False,False,1 person
+29,ged,autocorrelation,S07,166.6,1.3,False,False,1 person
+29,ged,autocorrelation,S08,130.5,1.02,True,True,1 person
+29,ged,autocorrelation,S09,70.9,0.55,False,False,1 person
+29,ged,autocorrelation,S10,58.1,0.45,False,False,1 person
+29,ged,autocorrelation,S11,127.9,1.0,True,True,1 person
+29,ged,autocorrelation,S12,64.3,0.5,False,True,1 person
+29,ged,autocorrelation,S13,131.7,1.02,True,True,1 person
+29,ged,autocorrelation,S14,72.9,0.57,False,False,1 person
+29,ged,autocorrelation,S15,50.8,0.4,False,False,1 person
+29,ged,autocorrelation,S16,85.5,0.67,False,False,1 person
+29,ged,autocorrelation,S17,131.9,1.03,True,True,1 person
+29,ged,autocorrelation,S19,95.2,0.74,False,False,1 person
+29,ged,autocorrelation,S20,51.3,0.4,False,False,1 person
+29,ged,autocorrelation,S21,84.1,0.65,False,False,1 person
+29,ged,autocorrelation,S23,64.1,0.5,False,True,1 person
+29,ged,autocorrelation,average,129.4,1.01,True,True,average
+29,ged,comb bank,S02,128.6,1.0,True,True,1 person
+29,ged,comb bank,S03,171.4,1.33,False,False,1 person
+29,ged,comb bank,S04,171.4,1.33,False,False,1 person
+29,ged,comb bank,S05,171.4,1.33,False,False,1 person
+29,ged,comb bank,S06,128.6,1.0,True,True,1 person
+29,ged,comb bank,S07,128.5,1.0,True,True,1 person
+29,ged,comb bank,S08,171.0,1.33,False,False,1 person
+29,ged,comb bank,S09,128.6,1.0,True,True,1 person
+29,ged,comb bank,S10,158.6,1.23,False,False,1 person
+29,ged,comb bank,S11,128.6,1.0,True,True,1 person
+29,ged,comb bank,S12,171.4,1.33,False,False,1 person
+29,ged,comb bank,S13,128.6,1.0,True,True,1 person
+29,ged,comb bank,S14,171.4,1.33,False,False,1 person
+29,ged,comb bank,S15,128.6,1.0,True,True,1 person
+29,ged,comb bank,S16,128.6,1.0,True,True,1 person
+29,ged,comb bank,S17,128.6,1.0,True,True,1 person
+29,ged,comb bank,S19,191.7,1.49,False,False,1 person
+29,ged,comb bank,S20,171.4,1.33,False,False,1 person
+29,ged,comb bank,S21,131.3,1.02,True,True,1 person
+29,ged,comb bank,S23,128.6,1.0,True,True,1 person
+29,ged,comb bank,average,128.6,1.0,True,True,average
+30,fcz,peak,S02,180.7,1.2,False,False,1 person
+30,fcz,peak,S03,149.5,1.0,True,True,1 person
+30,fcz,peak,S04,121.3,0.81,False,False,1 person
+30,fcz,peak,S05,118.1,0.79,False,False,1 person
+30,fcz,peak,S06,170.0,1.13,False,False,1 person
+30,fcz,peak,S07,123.6,0.82,False,False,1 person
+30,fcz,peak,S08,54.4,0.36,False,False,1 person
+30,fcz,peak,S09,149.5,1.0,True,True,1 person
+30,fcz,peak,S10,153.7,1.02,True,True,1 person
+30,fcz,peak,S11,73.9,0.49,False,True,1 person
+30,fcz,peak,S12,155.7,1.04,True,True,1 person
+30,fcz,peak,S13,108.3,0.72,False,False,1 person
+30,fcz,peak,S14,176.7,1.18,False,False,1 person
+30,fcz,peak,S15,127.3,0.85,False,False,1 person
+30,fcz,peak,S16,157.5,1.05,False,False,1 person
+30,fcz,peak,S17,156.2,1.04,False,False,1 person
+30,fcz,peak,S19,69.4,0.46,False,False,1 person
+30,fcz,peak,S20,130.8,0.87,False,False,1 person
+30,fcz,peak,S21,75.4,0.5,False,True,1 person
+30,fcz,peak,S23,149.5,1.0,True,True,1 person
+30,fcz,peak,average,149.5,1.0,True,True,average
+30,fcz,harmonic sum,S02,172.1,1.15,False,False,1 person
+30,fcz,harmonic sum,S03,150.4,1.0,True,True,1 person
+30,fcz,harmonic sum,S04,150.2,1.0,True,True,1 person
+30,fcz,harmonic sum,S05,73.4,0.49,False,True,1 person
+30,fcz,harmonic sum,S06,161.9,1.08,False,False,1 person
+30,fcz,harmonic sum,S07,195.9,1.3,False,False,1 person
+30,fcz,harmonic sum,S08,127.0,0.85,False,False,1 person
+30,fcz,harmonic sum,S09,124.7,0.83,False,False,1 person
+30,fcz,harmonic sum,S10,150.3,1.0,True,True,1 person
+30,fcz,harmonic sum,S11,74.8,0.5,False,True,1 person
+30,fcz,harmonic sum,S12,160.4,1.07,False,False,1 person
+30,fcz,harmonic sum,S13,87.4,0.58,False,False,1 person
+30,fcz,harmonic sum,S14,186.4,1.24,False,False,1 person
+30,fcz,harmonic sum,S15,150.3,1.0,True,True,1 person
+30,fcz,harmonic sum,S16,199.5,1.33,False,False,1 person
+30,fcz,harmonic sum,S17,157.2,1.05,False,False,1 person
+30,fcz,harmonic sum,S19,137.3,0.91,False,False,1 person
+30,fcz,harmonic sum,S20,199.6,1.33,False,False,1 person
+30,fcz,harmonic sum,S21,168.2,1.12,False,False,1 person
+30,fcz,harmonic sum,S23,149.7,1.0,True,True,1 person
+30,fcz,harmonic sum,average,74.8,0.5,False,True,average
+30,fcz,autocorrelation,S02,168.4,1.12,False,False,1 person
+30,fcz,autocorrelation,S03,69.8,0.46,False,False,1 person
+30,fcz,autocorrelation,S04,178.1,1.19,False,False,1 person
+30,fcz,autocorrelation,S05,54.0,0.36,False,False,1 person
+30,fcz,autocorrelation,S06,79.2,0.53,False,False,1 person
+30,fcz,autocorrelation,S07,77.8,0.52,False,True,1 person
+30,fcz,autocorrelation,S08,50.4,0.34,False,True,1 person
+30,fcz,autocorrelation,S09,99.5,0.66,False,False,1 person
+30,fcz,autocorrelation,S10,50.1,0.33,False,True,1 person
+30,fcz,autocorrelation,S11,69.0,0.46,False,False,1 person
+30,fcz,autocorrelation,S12,116.9,0.78,False,False,1 person
+30,fcz,autocorrelation,S13,59.3,0.4,False,False,1 person
+30,fcz,autocorrelation,S14,166.4,1.11,False,False,1 person
+30,fcz,autocorrelation,S15,148.6,0.99,True,True,1 person
+30,fcz,autocorrelation,S16,193.0,1.29,False,False,1 person
+30,fcz,autocorrelation,S17,82.4,0.55,False,False,1 person
+30,fcz,autocorrelation,S19,68.2,0.45,False,False,1 person
+30,fcz,autocorrelation,S20,111.8,0.74,False,False,1 person
+30,fcz,autocorrelation,S21,85.2,0.57,False,False,1 person
+30,fcz,autocorrelation,S23,119.3,0.79,False,False,1 person
+30,fcz,autocorrelation,average,155.6,1.04,True,True,average
+30,fcz,comb bank,S02,163.5,1.09,False,False,1 person
+30,fcz,comb bank,S03,75.0,0.5,False,True,1 person
+30,fcz,comb bank,S04,75.0,0.5,False,True,1 person
+30,fcz,comb bank,S05,54.8,0.37,False,False,1 person
+30,fcz,comb bank,S06,120.9,0.81,False,False,1 person
+30,fcz,comb bank,S07,50.9,0.34,False,True,1 person
+30,fcz,comb bank,S08,56.3,0.38,False,False,1 person
+30,fcz,comb bank,S09,75.0,0.5,False,True,1 person
+30,fcz,comb bank,S10,104.2,0.69,False,False,1 person
+30,fcz,comb bank,S11,112.7,0.75,False,False,1 person
+30,fcz,comb bank,S12,151.4,1.01,True,True,1 person
+30,fcz,comb bank,S13,68.2,0.45,False,False,1 person
+30,fcz,comb bank,S14,176.4,1.18,False,False,1 person
+30,fcz,comb bank,S15,150.0,1.0,True,True,1 person
+30,fcz,comb bank,S16,150.0,1.0,True,True,1 person
+30,fcz,comb bank,S17,156.9,1.05,False,False,1 person
+30,fcz,comb bank,S19,181.1,1.21,False,False,1 person
+30,fcz,comb bank,S20,200.0,1.33,False,False,1 person
+30,fcz,comb bank,S21,166.8,1.11,False,False,1 person
+30,fcz,comb bank,S23,75.0,0.5,False,True,1 person
+30,fcz,comb bank,average,75.0,0.5,False,True,average
+30,ged,peak,S02,168.5,1.12,False,False,1 person
+30,ged,peak,S03,149.5,1.0,True,True,1 person
+30,ged,peak,S04,149.5,1.0,True,True,1 person
+30,ged,peak,S05,68.4,0.46,False,False,1 person
+30,ged,peak,S06,149.5,1.0,True,True,1 person
+30,ged,peak,S07,131.0,0.87,False,False,1 person
+30,ged,peak,S08,53.7,0.36,False,False,1 person
+30,ged,peak,S09,149.5,1.0,True,True,1 person
+30,ged,peak,S10,159.5,1.06,False,False,1 person
+30,ged,peak,S11,64.4,0.43,False,False,1 person
+30,ged,peak,S12,88.9,0.59,False,False,1 person
+30,ged,peak,S13,158.5,1.06,False,False,1 person
+30,ged,peak,S14,106.8,0.71,False,False,1 person
+30,ged,peak,S15,149.5,1.0,True,True,1 person
+30,ged,peak,S16,173.7,1.16,False,False,1 person
+30,ged,peak,S17,98.6,0.66,False,False,1 person
+30,ged,peak,S19,58.9,0.39,False,False,1 person
+30,ged,peak,S20,133.3,0.89,False,False,1 person
+30,ged,peak,S21,149.5,1.0,True,True,1 person
+30,ged,peak,S23,155.5,1.04,True,True,1 person
+30,ged,peak,average,149.5,1.0,True,True,average
+30,ged,harmonic sum,S02,100.3,0.67,False,False,1 person
+30,ged,harmonic sum,S03,75.1,0.5,False,True,1 person
+30,ged,harmonic sum,S04,149.9,1.0,True,True,1 person
+30,ged,harmonic sum,S05,136.4,0.91,False,False,1 person
+30,ged,harmonic sum,S06,74.8,0.5,False,True,1 person
+30,ged,harmonic sum,S07,74.8,0.5,False,True,1 person
+30,ged,harmonic sum,S08,53.7,0.36,False,False,1 person
+30,ged,harmonic sum,S09,150.2,1.0,True,True,1 person
+30,ged,harmonic sum,S10,157.5,1.05,False,False,1 person
+30,ged,harmonic sum,S11,65.0,0.43,False,False,1 person
+30,ged,harmonic sum,S12,149.8,1.0,True,True,1 person
+30,ged,harmonic sum,S13,180.1,1.2,False,False,1 person
+30,ged,harmonic sum,S14,186.2,1.24,False,False,1 person
+30,ged,harmonic sum,S15,150.3,1.0,True,True,1 person
+30,ged,harmonic sum,S16,149.8,1.0,True,True,1 person
+30,ged,harmonic sum,S17,180.6,1.2,False,False,1 person
+30,ged,harmonic sum,S19,112.4,0.75,False,False,1 person
+30,ged,harmonic sum,S20,199.9,1.33,False,False,1 person
+30,ged,harmonic sum,S21,149.6,1.0,True,True,1 person
+30,ged,harmonic sum,S23,150.2,1.0,True,True,1 person
+30,ged,harmonic sum,average,74.8,0.5,False,True,average
+30,ged,autocorrelation,S02,83.0,0.55,False,False,1 person
+30,ged,autocorrelation,S03,80.2,0.53,False,False,1 person
+30,ged,autocorrelation,S04,73.3,0.49,False,True,1 person
+30,ged,autocorrelation,S05,60.2,0.4,False,False,1 person
+30,ged,autocorrelation,S06,180.1,1.2,False,False,1 person
+30,ged,autocorrelation,S07,105.5,0.7,False,False,1 person
+30,ged,autocorrelation,S08,144.5,0.96,True,True,1 person
+30,ged,autocorrelation,S09,74.8,0.5,False,True,1 person
+30,ged,autocorrelation,S10,50.0,0.33,False,True,1 person
+30,ged,autocorrelation,S11,75.0,0.5,False,True,1 person
+30,ged,autocorrelation,S12,76.6,0.51,False,True,1 person
+30,ged,autocorrelation,S13,59.0,0.39,False,False,1 person
+30,ged,autocorrelation,S14,92.1,0.61,False,False,1 person
+30,ged,autocorrelation,S15,150.6,1.0,True,True,1 person
+30,ged,autocorrelation,S16,92.6,0.62,False,False,1 person
+30,ged,autocorrelation,S17,55.4,0.37,False,False,1 person
+30,ged,autocorrelation,S19,59.5,0.4,False,False,1 person
+30,ged,autocorrelation,S20,66.2,0.44,False,False,1 person
+30,ged,autocorrelation,S21,74.3,0.49,False,True,1 person
+30,ged,autocorrelation,S23,74.9,0.5,False,True,1 person
+30,ged,autocorrelation,average,75.2,0.5,False,True,average
+30,ged,comb bank,S02,169.8,1.13,False,False,1 person
+30,ged,comb bank,S03,75.0,0.5,False,True,1 person
+30,ged,comb bank,S04,75.0,0.5,False,True,1 person
+30,ged,comb bank,S05,136.2,0.91,False,False,1 person
+30,ged,comb bank,S06,75.0,0.5,False,True,1 person
+30,ged,comb bank,S07,60.0,0.4,False,False,1 person
+30,ged,comb bank,S08,141.2,0.94,False,False,1 person
+30,ged,comb bank,S09,75.0,0.5,False,True,1 person
+30,ged,comb bank,S10,157.5,1.05,False,False,1 person
+30,ged,comb bank,S11,75.0,0.5,False,True,1 person
+30,ged,comb bank,S12,150.1,1.0,True,True,1 person
+30,ged,comb bank,S13,50.0,0.33,False,True,1 person
+30,ged,comb bank,S14,54.0,0.36,False,False,1 person
+30,ged,comb bank,S15,150.0,1.0,True,True,1 person
+30,ged,comb bank,S16,150.1,1.0,True,True,1 person
+30,ged,comb bank,S17,111.2,0.74,False,False,1 person
+30,ged,comb bank,S19,75.0,0.5,False,True,1 person
+30,ged,comb bank,S20,200.0,1.33,False,False,1 person
+30,ged,comb bank,S21,150.0,1.0,True,True,1 person
+30,ged,comb bank,S23,150.0,1.0,True,True,1 person
+30,ged,comb bank,average,75.0,0.5,False,True,average

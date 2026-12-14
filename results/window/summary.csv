@@ -1,0 +1,57 @@
+signal,estimator,"window, s",1 person ok,1 person ok up to octave,average ok,average ok up to octave
+fcz,peak,5,4,12,2,11
+fcz,harmonic sum,5,6,14,13,22
+fcz,autocorrelation,5,4,13,11,20
+fcz,comb bank,5,7,13,16,21
+fcz,peak,10,4,12,3,10
+fcz,harmonic sum,10,5,15,18,35
+fcz,autocorrelation,10,4,13,11,26
+fcz,comb bank,10,7,14,16,25
+fcz,peak,20,5,13,16,29
+fcz,harmonic sum,20,6,17,34,57
+fcz,autocorrelation,20,5,14,15,32
+fcz,comb bank,20,7,15,20,38
+fcz,peak,30,6,16,25,43
+fcz,harmonic sum,30,7,19,51,75
+fcz,autocorrelation,30,6,15,19,42
+fcz,comb bank,30,9,17,40,57
+fcz,peak,60,9,19,35,66
+fcz,harmonic sum,60,10,22,63,93
+fcz,autocorrelation,60,7,16,31,62
+fcz,comb bank,60,10,21,58,85
+fcz,peak,120,12,21,55,81
+fcz,harmonic sum,120,13,29,72,100
+fcz,autocorrelation,120,9,17,45,70
+fcz,comb bank,120,18,33,74,99
+fcz,peak,240,16,28,60,90
+fcz,harmonic sum,240,20,38,70,100
+fcz,autocorrelation,240,10,20,40,70
+fcz,comb bank,240,26,42,70,100
+ged,peak,5,3,11,3,11
+ged,harmonic sum,5,5,14,16,27
+ged,autocorrelation,5,5,13,14,31
+ged,comb bank,5,9,14,24,32
+ged,peak,10,4,12,2,9
+ged,harmonic sum,10,7,17,31,51
+ged,autocorrelation,10,5,14,16,33
+ged,comb bank,10,8,15,19,31
+ged,peak,20,6,15,18,32
+ged,harmonic sum,20,9,22,47,79
+ged,autocorrelation,20,6,16,18,41
+ged,comb bank,20,8,16,25,50
+ged,peak,30,8,18,29,51
+ged,harmonic sum,30,12,27,53,89
+ged,autocorrelation,30,8,18,22,55
+ged,comb bank,30,12,20,48,65
+ged,peak,60,11,22,38,66
+ged,harmonic sum,60,17,35,57,98
+ged,autocorrelation,60,10,22,38,80
+ged,comb bank,60,18,32,54,79
+ged,peak,120,16,28,50,79
+ged,harmonic sum,120,25,48,73,100
+ged,autocorrelation,120,14,24,49,84
+ged,comb bank,120,33,52,62,91
+ged,peak,240,16,34,40,60
+ged,harmonic sum,240,36,66,80,100
+ged,autocorrelation,240,15,30,50,90
+ged,comb bank,240,43,67,70,100

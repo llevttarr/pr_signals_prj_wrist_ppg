@@ -1,0 +1,11 @@
+step,group,% ok,% ok up to octave
+"FCz, highest power 0.5-5 Hz",1 person,5,24
+"FCz, highest power 0.5-5 Hz",average,40,80
++ whitening (local SNR),1 person,12,30
++ whitening (local SNR),average,30,90
++ search 50-200 BPM,1 person,16,28
++ search 50-200 BPM,average,60,90
++ harmonic sum,1 person,20,38
++ harmonic sum,average,70,100
++ GED spatial filter,1 person,36,66
++ GED spatial filter,average,80,100
